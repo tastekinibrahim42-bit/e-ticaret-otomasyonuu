@@ -1,0 +1,73 @@
+{
+  "islem": {
+    "ham_satir": 1067371,
+    "eksik_oran": {
+      "Invoice": 0.0,
+      "StockCode": 0.0,
+      "Description": 0.0041,
+      "Quantity": 0.0,
+      "InvoiceDate": 0.0,
+      "Price": 0.0,
+      "Customer ID": 0.2277,
+      "Country": 0.0
+    },
+    "tam_tekrar_satir": 34335,
+    "iptal_satir": 19104,
+    "urun_disi_kod_satir": 4790,
+    "gecersiz_adet_fiyat_satir": 5928,
+    "musterisiz_satir": 226637,
+    "adet_aykiri": 53019,
+    "birim_fiyat_aykiri": 75033,
+    "tutar_aykiri": 82133,
+    "temiz_satir": 1003214,
+    "benzersiz_musteri": 5852,
+    "benzersiz_urun": 4707,
+    "benzersiz_fatura": 39516,
+    "ilk_tarih": "2009-12-01 07:45:00",
+    "son_tarih": "2011-12-09 12:50:00",
+    "ulke_sayisi": 43
+  },
+  "urun": {
+    "toplam": 45527,
+    "pazaryeri": {
+      "Olist (Brezilya)": 32951,
+      "Trendyol": 7869,
+      "UK Online Retail": 4707
+    },
+    "kaynak": {
+      "Olist Brazilian E-Commerce (Kaggle)": 32951,
+      "Turkish E-Commerce Product Returns (Hugging Face)": 7869,
+      "UCI Online Retail II": 4707
+    },
+    "eksik_oran": {
+      "urun_id": 0.0,
+      "urun_adi": 0.7238,
+      "marka": 0.8272,
+      "ana_kategori": 0.0,
+      "alt_kategori": 0.0,
+      "pazaryeri": 0.0,
+      "guncel_fiyat": 0.0,
+      "onceki_fiyat": 0.7773,
+      "indirim_orani": 0.7773,
+      "para_birimi": 0.0,
+      "urun_puani": 0.107,
+      "yorum_sayisi": 0.1069,
+      "stok_durumu": 1.0,
+      "satici": 0.0,
+      "urun_baglantisi": 0.8272,
+      "veri_kaynagi": 0.0,
+      "veri_turu": 0.0,
+      "veri_toplama_tarihi": 0.0,
+      "son_guncelleme_tarihi": 0.0,
+      "kaynak_donemi": 0.0,
+      "farkli_fiyat_sayisi": 0.0,
+      "fiyat_aykiri": 0.0
+    },
+    "fiyat_aykiri": 3720,
+    "diger_kategori_orani": 0.05724075823137918
+  },
+  "sentetik": {
+    "urun": 96,
+    "islem": 6500
+  }
+}

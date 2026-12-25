@@ -1,0 +1,171 @@
+{
+  "egitim_tarihi": "2026-12-25T10:54:15+00:00",
+  "rfm": {
+    "musteri_sayisi": 5852,
+    "k": 4,
+    "pca_aciklanan_varyans": [
+      0.7631317956951895,
+      0.18802271033094103
+    ],
+    "silhouette": 0.36585189605924534,
+    "segmentler": {
+      "Kayıp / Uyuyan": 1894,
+      "Sadık Müşteriler": 1401,
+      "Şampiyonlar": 1280,
+      "Riskli (Kazanılmalı)": 830,
+      "Yeni / Potansiyel": 447
+    }
+  },
+  "churn": {
+    "en_iyi_model": "Random Forest",
+    "bilgi": {
+      "egitim_kesim": "2010-12-09",
+      "test_kesim": "2011-06-09",
+      "pencere_gun": 183,
+      "egitim_n": 4236,
+      "test_n": 4326,
+      "egitim_churn_orani": 0.5278564683663833,
+      "test_churn_orani": 0.42625982431807674,
+      "ozellikler": [
+        "Son alışverişten beri geçen gün",
+        "Fatura sayısı",
+        "Toplam harcama",
+        "Ortalama sepet tutarı",
+        "Müşteri yaşı (gün)",
+        "Ürün çeşidi",
+        "Son 90 gün harcama",
+        "Son 90 gün fatura",
+        "Ortalama alışveriş aralığı (gün)",
+        "İptal fatura sayısı"
+      ],
+      "parametreler": {
+        "Lojistik Regresyon": "StandardScaler + L2, class_weight=balanced, max_iter=2000",
+        "Random Forest": "300 ağaç, max_depth=8, min_samples_leaf=5, class_weight=balanced",
+        "Gradient Boosting (HistGB)": "200 iterasyon, öğrenme oranı 0,05, max_depth=4"
+      }
+    },
+    "harcama": {
+      "r2_log": 0.26615586492904764,
+      "mae": 823.127471386695,
+      "mae_naif": 803.0887889286291,
+      "spearman": 0.5729257814703266,
+      "spearman_naif": 0.5723612205433001,
+      "medyan_gercek": 183.58999999999997
+    },
+    "metrikler": [
+      {
+        "model": "Lojistik Regresyon (temel model)",
+        "roc_auc": 0.7723845964261554,
+        "auc_ci_alt": 0.7591129041040582,
+        "auc_ci_ust": 0.7854039087063097,
+        "pr_auc": 0.6925742636477747,
+        "accuracy": 0.6907073509015257,
+        "precision": 0.6082121471343028,
+        "recall": 0.7711496746203904,
+        "f1": 0.6800573888091822
+      },
+      {
+        "model": "Random Forest",
+        "roc_auc": 0.7743023085084626,
+        "auc_ci_alt": 0.7607677212947402,
+        "auc_ci_ust": 0.7872539058885293,
+        "pr_auc": 0.6900512518486155,
+        "accuracy": 0.6902450300508552,
+        "precision": 0.5955993930197269,
+        "recall": 0.851409978308026,
+        "f1": 0.7008928571428571
+      },
+      {
+        "model": "Gradient Boosting (HistGB)",
+        "roc_auc": 0.7683887984813871,
+        "auc_ci_alt": 0.7556591497250096,
+        "auc_ci_ust": 0.7815021272179778,
+        "pr_auc": 0.6872551898527037,
+        "accuracy": 0.6749884419787332,
+        "precision": 0.5822072072072072,
+        "recall": 0.8411062906724512,
+        "f1": 0.6881100266193434
+      },
+      {
+        "model": "Yalnız recency (kural tabanlı referans)",
+        "roc_auc": 0.730119004336647,
+        "auc_ci_alt": null,
+        "auc_ci_ust": null,
+        "pr_auc": 0.6426534239674525,
+        "accuracy": null,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      }
+    ]
+  },
+  "anomali": {
+    "musteri_sayisi": 5852,
+    "kontaminasyon": 0.05,
+    "iso_anomali": 293,
+    "ae_anomali": 293,
+    "ortak_anomali": 94,
+    "jaccard": 0.1910569105691057,
+    "ae_esik": 0.07816229883410936,
+    "ozellikler": [
+      "Fatura sayısı",
+      "Toplam harcama",
+      "Ortalama sepet",
+      "Ürün çeşidi",
+      "Satır başına ortalama adet",
+      "En yüksek fatura tutarı",
+      "İptal fatura oranı"
+    ],
+    "parametreler": {
+      "Isolation Forest": "200 ağaç, contamination=0.05",
+      "Autoencoder": "MLP 7-8-3-8-7, tanh, erken durdurma; eşik = hata dağılımının üst yüzdeliği"
+    }
+  },
+  "oneri": {
+    "kural": {
+      "sepet_sayisi": 32579,
+      "urun_sayisi": 695,
+      "sik_kume_sayisi": 1381,
+      "min_destek": 0.01,
+      "min_guven": 0.3,
+      "kural_sayisi": 937
+    },
+    "dogrulama": {
+      "n": 200,
+      "egitim_guven_ort": 0.5746007326062968,
+      "test_guven_ort": 0.5613526194829183,
+      "korelasyon": 0.8061011345704302
+    },
+    "ayrim_tarihi": "2011-09-09",
+    "cf": {
+      "k": 10,
+      "degerlendirilen_musteri": 2195,
+      "urun_sayisi": 3971,
+      "cf_isabet_orani": 0.3612756264236902,
+      "pop_isabet_orani": 0.29248291571753987,
+      "cf_precision": 0.06095671981776766,
+      "pop_precision": 0.04136674259681093
+    }
+  },
+  "esneklik": {
+    "ozet": {
+      "urun_sayisi": 2926,
+      "hafta_gozlem": 172205,
+      "medyan_esneklik": -2.3686254313133417,
+      "q1": -3.4996655205349327,
+      "q3": -1.5407085947618626,
+      "anlamli_negatif_orani": 0.8547505126452495,
+      "esnek_orani": 0.8246753246753247
+    },
+    "geri_test": {
+      "n": 40940,
+      "urun_sayisi": 2214,
+      "model_mae_log": 0.8550300676266851,
+      "referans_mae_log": 0.9915615029213102,
+      "iyilesme_orani": 0.13769336031338453,
+      "model_daha_iyi_urun_orani": 0.7262872628726287,
+      "wilcoxon_p": 1.0641887687110673e-110,
+      "ayrim_tarihi": "2011-06-06"
+    }
+  }
+}

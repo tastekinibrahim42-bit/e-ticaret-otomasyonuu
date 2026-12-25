@@ -1,0 +1,36 @@
+﻿tablo,alan,tip,aciklama,bulundugu_kaynaklar
+urunler,urun_id,metin,"Kaynak önekli benzersiz ürün kimliği (TY-, OL-, UK-)",Tümü
+urunler,urun_adi,metin,Ürün adı,"Trendyol, UCI (Olist yayımlamaz)"
+urunler,marka,metin,Standartlaştırılmış marka,Yalnız Trendyol
+urunler,ana_kategori,kategori,Ana kategori (Olist: eşleme tablosu; diğerleri: ürün adından kural tabanlı),Tümü
+urunler,alt_kategori,kategori,Alt kategori,Tümü
+urunler,pazaryeri,kategori,Verinin ait olduğu pazaryeri/mağaza,Tümü
+urunler,guncel_fiyat,sayı,Son gözlenen satış fiyatı (Trendyol: yorum satırlarındaki fiyatın medyanı),Tümü
+urunler,onceki_fiyat,sayı,Güncel fiyattan önceki farklı satış fiyatı; yoksa boş,"Olist, UCI"
+urunler,indirim_orani,oran 0-1,(önceki - güncel) / önceki; fiyat düşmediyse 0; önceki fiyat yoksa boş,"Olist, UCI"
+urunler,para_birimi,metin,"TRY, BRL veya GBP; fiyatlar dönüştürülmez",Tümü
+urunler,urun_puani,sayı 1-5,Trendyol: yayımlanan ürün ortalaması; Olist: ürünü içeren siparişlerin puan ortalaması,"Trendyol, Olist"
+urunler,yorum_sayisi,sayı,Olist: değerlendirilen sipariş sayısı; Trendyol: veri setindeki yorum satırı sayısı (toplam yorum değil),"Trendyol, Olist"
+urunler,stok_durumu,metin,Hiçbir kaynakta yoktur; boş bırakılmıştır,Yok
+urunler,satici,metin,Satıcı kimliği (anonim/numaralı),Tümü
+urunler,urun_baglantisi,metin,Ürün sayfası adresi,Yalnız Trendyol
+urunler,veri_kaynagi,metin,Açık veri setinin adı,Tümü
+urunler,veri_turu,metin,gercek / sentetik (katalogda yalnız gercek),Tümü
+urunler,veri_toplama_tarihi,tarih (UTC),Açık veri dosyasının bu sistem tarafından indirildiği an,Tümü
+urunler,son_guncelleme_tarihi,tarih (UTC),Kaynağın son başarılı güncellenme anı,Tümü
+urunler,kaynak_donemi,metin,Verinin ait olduğu gerçek dönem,Tümü
+urunler,farkli_fiyat_sayisi,sayı,Ürün için gözlenen farklı fiyat sayısı,Tümü
+urunler,fiyat_aykiri,mantıksal,"Pazaryeri içinde 1,5×IQR dışında mı (silinmez)",Tümü
+musteriler,musteri_id,tam sayı,Anonim müşteri numarası,UCI
+musteriler,recency,gün,Son alışverişten veri sonuna kadar geçen gün,UCI
+musteriler,frequency,sayı,Benzersiz fatura sayısı,UCI
+musteriler,monetary,GBP,Gözlenen toplam harcama,UCI
+musteriler,r_skor / f_skor / m_skor,1-5,Beşte birlik dilim skorları,UCI
+musteriler,segment,kategori,RFM skor kurallarıyla atanan segment,UCI
+musteriler,kume,kategori,K-Means küme adı,UCI
+musteriler,churn_olasiligi,olasılık,Test kesiminde en iyi modelin terk olasılığı (o tarihte aktif müşteriler),UCI
+musteriler,iso_skor / ae_hata,sayı,Isolation Forest skoru ve Autoencoder yeniden kurma hatası,UCI
+musteriler,durum,kategori,Olağan / hangi yöntem(ler)in olağandışı işaretlediği,UCI
+islemler (yerel),"fatura_no, stok_kodu, adet, tarih, birim_fiyat, tutar",karışık,"Temizlenmiş satış satırları; depoya konmaz, boru hattı yeniden üretir",UCI
+esneklik,esneklik,sayı,Haftalık log(adet) - log(fiyat) regresyon eğimi,UCI
+kurallar,destek / guven / lift,sayı,FP-Growth birliktelik kuralı ölçüleri,UCI

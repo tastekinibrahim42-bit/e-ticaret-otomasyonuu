@@ -1,0 +1,30 @@
+[
+  {
+    "pazaryeri": "Trendyol",
+    "url": "https://www.trendyol.com/robots.txt",
+    "kontrol_zamani": "2026-12-25T10:20:07+00:00",
+    "http_durumu": 200,
+    "erisim": "acik"
+  },
+  {
+    "pazaryeri": "Hepsiburada",
+    "url": "https://www.hepsiburada.com/robots.txt",
+    "kontrol_zamani": "2026-12-25T10:20:10+00:00",
+    "http_durumu": 200,
+    "erisim": "acik"
+  },
+  {
+    "pazaryeri": "N11",
+    "url": "https://www.n11.com/robots.txt",
+    "kontrol_zamani": "2026-12-25T10:20:12+00:00",
+    "http_durumu": 403,
+    "erisim": "reddedildi"
+  },
+  {
+    "pazaryeri": "Cimri",
+    "url": "https://www.cimri.com/robots.txt",
+    "kontrol_zamani": "2026-12-25T10:20:14+00:00",
+    "http_durumu": 200,
+    "erisim": "acik"
+  }
+]
