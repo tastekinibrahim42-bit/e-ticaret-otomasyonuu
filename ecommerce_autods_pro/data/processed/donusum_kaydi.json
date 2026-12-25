@@ -1,0 +1,162 @@
+[
+  {
+    "sira": 1,
+    "kaynak": "UCI Online Retail II",
+    "adim": "tip_standardizasyonu",
+    "aciklama": "Tarih datetime, adet/fiyat sayısal, stok kodu büyük harf, müşteri kimliği tam sayı yapıldı.",
+    "kayit_once": 1067371,
+    "kayit_sonra": 1067371,
+    "etkilenen_kayit": 0,
+    "zaman": "2026-12-25T10:54:11+00:00"
+  },
+  {
+    "sira": 2,
+    "kaynak": "UCI Online Retail II",
+    "adim": "tekrar_temizleme",
+    "aciklama": "Tüm sütunları aynı olan tekrar satırlar çıkarıldı (ilk kayıt korundu).",
+    "kayit_once": 1067371,
+    "kayit_sonra": 1033036,
+    "etkilenen_kayit": 34335,
+    "zaman": "2026-12-25T10:54:12+00:00"
+  },
+  {
+    "sira": 3,
+    "kaynak": "UCI Online Retail II",
+    "adim": "iptal_ayirma",
+    "aciklama": "Fatura numarası 'C' ile başlayan iptal/iade satırları ayrı tabloya alındı.",
+    "kayit_once": 1033036,
+    "kayit_sonra": 1013932,
+    "etkilenen_kayit": 19104,
+    "zaman": "2026-12-25T10:54:12+00:00"
+  },
+  {
+    "sira": 4,
+    "kaynak": "UCI Online Retail II",
+    "adim": "urun_disi_kodlar",
+    "aciklama": "Kargo, banka masrafı, düzeltme gibi ürün olmayan stok kodları çıkarıldı.",
+    "kayit_once": 1013932,
+    "kayit_sonra": 1009142,
+    "etkilenen_kayit": 4790,
+    "zaman": "2026-12-25T10:54:12+00:00"
+  },
+  {
+    "sira": 5,
+    "kaynak": "UCI Online Retail II",
+    "adim": "hatali_fiyat_adet",
+    "aciklama": "Adedi veya birim fiyatı sıfır/negatif olan satırlar hatalı kabul edilip çıkarıldı.",
+    "kayit_once": 1009142,
+    "kayit_sonra": 1003214,
+    "etkilenen_kayit": 5928,
+    "zaman": "2026-12-25T10:54:12+00:00"
+  },
+  {
+    "sira": 6,
+    "kaynak": "UCI Online Retail II",
+    "adim": "eksik_musteri",
+    "aciklama": "Müşteri kimliği eksik satırlar silinmedi; 'musteri_var' bayrağı ile işaretlendi ve yalnızca müşteri bazlı analizlerin dışında tutuldu.",
+    "kayit_once": 1003214,
+    "kayit_sonra": 1003214,
+    "etkilenen_kayit": 226637,
+    "zaman": "2026-12-25T10:54:12+00:00"
+  },
+  {
+    "sira": 7,
+    "kaynak": "UCI Online Retail II",
+    "adim": "iqr_isaretleme",
+    "aciklama": "Adet, birim fiyat ve tutar için 1,5×IQR dışındaki değerler bayraklandı; silinmedi.",
+    "kayit_once": 1003214,
+    "kayit_sonra": 1003214,
+    "etkilenen_kayit": 82133,
+    "zaman": "2026-12-25T10:54:12+00:00"
+  },
+  {
+    "sira": 8,
+    "kaynak": "Turkish E-Commerce Product Returns (Hugging Face)",
+    "adim": "urun_bazinda_birlestirme",
+    "aciklama": "Yorum satırları ürün kimliğine (URL içindeki -p- numarası) göre tek ürün kaydına indirildi.",
+    "kayit_once": 30411,
+    "kayit_sonra": 7869,
+    "etkilenen_kayit": 22542,
+    "zaman": "2026-12-25T10:54:12+00:00"
+  },
+  {
+    "sira": 9,
+    "kaynak": "Turkish E-Commerce Product Returns (Hugging Face)",
+    "adim": "kategori_esleme",
+    "aciklama": "Ürün adı ve markadan anahtar kelime kurallarıyla ana/alt kategori atandı; eşleşmeyenler 'Diğer' kaldı.",
+    "kayit_once": 7869,
+    "kayit_sonra": 7869,
+    "etkilenen_kayit": 7730,
+    "zaman": "2026-12-25T10:54:12+00:00"
+  },
+  {
+    "sira": 10,
+    "kaynak": "Olist Brazilian E-Commerce (Kaggle)",
+    "adim": "fiyatsiz_urunler",
+    "aciklama": "Hiç satış satırı (dolayısıyla fiyatı) olmayan ürünler katalog dışında bırakıldı.",
+    "kayit_once": 32951,
+    "kayit_sonra": 32951,
+    "etkilenen_kayit": 0,
+    "zaman": "2026-12-25T10:54:14+00:00"
+  },
+  {
+    "sira": 11,
+    "kaynak": "Olist Brazilian E-Commerce (Kaggle)",
+    "adim": "kategori_esleme",
+    "aciklama": "74 Olist kategorisi eşleme tablosuyla Türkçe ana/alt kategoriye çevrildi.",
+    "kayit_once": 32951,
+    "kayit_sonra": 32951,
+    "etkilenen_kayit": 31211,
+    "zaman": "2026-12-25T10:54:14+00:00"
+  },
+  {
+    "sira": 12,
+    "kaynak": "UCI Online Retail II",
+    "adim": "urun_bazinda_birlestirme",
+    "aciklama": "Temiz satış satırları stok koduna göre tek ürün kaydına indirildi.",
+    "kayit_once": 1003214,
+    "kayit_sonra": 4707,
+    "etkilenen_kayit": 998507,
+    "zaman": "2026-12-25T10:54:14+00:00"
+  },
+  {
+    "sira": 13,
+    "kaynak": "UCI Online Retail II",
+    "adim": "kategori_esleme",
+    "aciklama": "Ürün açıklamasındaki anahtar kelimelerle ana/alt kategori atandı; eşleşmeyenler 'Diğer' kaldı.",
+    "kayit_once": 4707,
+    "kayit_sonra": 4707,
+    "etkilenen_kayit": 3980,
+    "zaman": "2026-12-25T10:54:14+00:00"
+  },
+  {
+    "sira": 14,
+    "kaynak": "Birleşik katalog",
+    "adim": "tekillestirme",
+    "aciklama": "Aynı ürün kimliğine sahip kayıtlar tekilleştirildi.",
+    "kayit_once": 45527,
+    "kayit_sonra": 45527,
+    "etkilenen_kayit": 0,
+    "zaman": "2026-12-25T10:54:14+00:00"
+  },
+  {
+    "sira": 15,
+    "kaynak": "Birleşik katalog",
+    "adim": "hatali_fiyat",
+    "aciklama": "Fiyatı eksik, sıfır veya negatif olan ürünler çıkarıldı.",
+    "kayit_once": 45527,
+    "kayit_sonra": 45527,
+    "etkilenen_kayit": 0,
+    "zaman": "2026-12-25T10:54:14+00:00"
+  },
+  {
+    "sira": 16,
+    "kaynak": "Birleşik katalog",
+    "adim": "iqr_isaretleme",
+    "aciklama": "Fiyat aykırı değerleri pazaryeri içinde 1,5×IQR ile bayraklandı; silinmedi.",
+    "kayit_once": 45527,
+    "kayit_sonra": 45527,
+    "etkilenen_kayit": 3720,
+    "zaman": "2026-12-25T10:54:14+00:00"
+  }
+]

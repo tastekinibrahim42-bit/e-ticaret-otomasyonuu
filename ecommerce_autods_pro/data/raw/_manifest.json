@@ -1,0 +1,103 @@
+{
+  "files": {
+    "uci_online_retail_ii/online_retail_ii.zip": {
+      "source": "uci_online_retail_ii",
+      "url": "https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip",
+      "license": "CC BY 4.0",
+      "bytes": 45622418,
+      "sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+      "downloaded_at": "2026-12-25T10:07:20+00:00"
+    },
+    "olist/products.parquet": {
+      "source": "olist",
+      "url": "https://huggingface.co/datasets/rachelvo/olist-ecommerce-analytics/resolve/main/products.parquet",
+      "license": "CC BY-NC-SA 4.0",
+      "bytes": 1408657,
+      "sha256": "79eb63616211ccbddb5382a134eb86f46d4fd3c9978a09819776ab3c9cca6d8a",
+      "downloaded_at": "2026-12-25T10:07:24+00:00"
+    },
+    "olist/order_items.parquet": {
+      "source": "olist",
+      "url": "https://huggingface.co/datasets/rachelvo/olist-ecommerce-analytics/resolve/main/order_items.parquet",
+      "license": "CC BY-NC-SA 4.0",
+      "bytes": 6390129,
+      "sha256": "2656be426160e5dbee05b93df84911ec27d53e3dc956cd499cea8cb6034d432e",
+      "downloaded_at": "2026-12-25T10:07:29+00:00"
+    },
+    "olist/orders.parquet": {
+      "source": "olist",
+      "url": "https://huggingface.co/datasets/rachelvo/olist-ecommerce-analytics/resolve/main/orders.parquet",
+      "license": "CC BY-NC-SA 4.0",
+      "bytes": 10220879,
+      "sha256": "63223c126ff0cb2e7263742474640b270043a3e0b9574f6f1257dbb656b25fe6",
+      "downloaded_at": "2026-12-25T10:07:33+00:00"
+    },
+    "olist/reviews.parquet": {
+      "source": "olist",
+      "url": "https://huggingface.co/datasets/rachelvo/olist-ecommerce-analytics/resolve/main/reviews.parquet",
+      "license": "CC BY-NC-SA 4.0",
+      "bytes": 9442199,
+      "sha256": "01e1207dbe3b7e8c988c4772a05b6acbff0145d67d6eb6d31516f32b88b27938",
+      "downloaded_at": "2026-12-25T10:07:37+00:00"
+    },
+    "olist/sellers.parquet": {
+      "source": "olist",
+      "url": "https://huggingface.co/datasets/rachelvo/olist-ecommerce-analytics/resolve/main/sellers.parquet",
+      "license": "CC BY-NC-SA 4.0",
+      "bytes": 135925,
+      "sha256": "1242add1e189f711e349ec38de07daf5edf3a78e785e49990bd9819139ea5c7a",
+      "downloaded_at": "2026-12-25T10:07:40+00:00"
+    },
+    "olist/customers.parquet": {
+      "source": "olist",
+      "url": "https://huggingface.co/datasets/rachelvo/olist-ecommerce-analytics/resolve/main/customers.parquet",
+      "license": "CC BY-NC-SA 4.0",
+      "bytes": 7016030,
+      "sha256": "7bf99e5e074ea84de1fec22c96bbd21c126926c90f126dc233059b51b220d84e",
+      "downloaded_at": "2026-12-25T10:07:44+00:00"
+    },
+    "olist/payments.parquet": {
+      "source": "olist",
+      "url": "https://huggingface.co/datasets/rachelvo/olist-ecommerce-analytics/resolve/main/payments.parquet",
+      "license": "CC BY-NC-SA 4.0",
+      "bytes": 3833405,
+      "sha256": "60d9ce74c41d8e2ee01e0d12cb2cafbbc98ca91b74e24c6d5c0692c124d495fb",
+      "downloaded_at": "2026-12-25T10:07:48+00:00"
+    },
+    "olist/category_translation.parquet": {
+      "source": "olist",
+      "url": "https://huggingface.co/datasets/rachelvo/olist-ecommerce-analytics/resolve/main/category_translation.parquet",
+      "license": "CC BY-NC-SA 4.0",
+      "bytes": 4458,
+      "sha256": "f2eebf7ac2bb57ba76cba235f3c77c84b003fc65d886d23e2e9e95eaefdf2d78",
+      "downloaded_at": "2026-12-25T10:07:50+00:00"
+    },
+    "tr_pazaryeri_yorum/train.parquet": {
+      "source": "tr_pazaryeri_yorum",
+      "url": "https://huggingface.co/datasets/EgehanK/turkish-ecommerce-product-returns/resolve/main/data/train-00000-of-00001.parquet",
+      "license": "CC BY 4.0",
+      "bytes": 3027407,
+      "sha256": "7e5a40e6051ea6581a6e851634c1019b33eefab95e933db3c174bebd07d38281",
+      "downloaded_at": "2026-12-25T10:07:53+00:00"
+    }
+  },
+  "runs": [
+    {
+      "started_at": "2026-12-25T10:05:45+00:00",
+      "downloaded": 10,
+      "skipped": 0,
+      "failed": 0,
+      "errors": [],
+      "finished_at": "2026-12-25T10:07:55+00:00"
+    },
+    {
+      "started_at": "2026-12-25T10:32:39+00:00",
+      "downloaded": 0,
+      "skipped": 10,
+      "failed": 0,
+      "errors": [],
+      "finished_at": "2026-12-25T10:32:39+00:00"
+    }
+  ],
+  "last_successful_update": "2026-12-25T10:32:39+00:00"
+}

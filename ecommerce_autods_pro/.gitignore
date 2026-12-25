@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
+.env
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/_manifest.json
+models/*.pkl
+logs/*.log
+.pytest_cache/
+.ipynb_checkpoints/
+data/interim/

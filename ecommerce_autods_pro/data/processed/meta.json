@@ -1,0 +1,24 @@
+{
+  "toplam_kayit": 1055337,
+  "benzersiz_urun": 45527,
+  "gercek_urun": 45527,
+  "gercek_islem": 1003214,
+  "ham_islem": 1067371,
+  "gercek_kayit": 1048741,
+  "sentetik_kayit": 6596,
+  "sentetik_urun": 96,
+  "sentetik_islem": 6500,
+  "pazaryeri_sayisi": 3,
+  "kategori_sayisi": 17,
+  "alt_kategori_sayisi": 78,
+  "musteri_sayisi": 5852,
+  "son_veri_guncellemesi": "2026-12-25T10:32:39+00:00",
+  "son_model_egitimi": "2026-12-25T10:54:15+00:00",
+  "son_boru_hatti": "2026-12-25T10:54:30+00:00",
+  "boru_hatti_suresi_sn": 18.4,
+  "kaynak_bazinda_urun": {
+    "Olist Brazilian E-Commerce (Kaggle)": 32951,
+    "Turkish E-Commerce Product Returns (Hugging Face)": 7869,
+    "UCI Online Retail II": 4707
+  }
+}
