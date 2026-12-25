@@ -1,0 +1,1 @@
+var e=e=>e&&/^https?:\/\//i.test(e)?e:null;export{e as t};

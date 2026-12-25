@@ -1,0 +1,139 @@
+{
+ "generated_at": "2026-12-25T15:33:24",
+ "generated_at_text": "25.12.2026 15:33",
+ "datasets": [
+  {
+   "file": "anomalies.json",
+   "title": "Anomaliler",
+   "status": "ok",
+   "message": "",
+   "records": 59,
+   "size_kb": 69.0
+  },
+  {
+   "file": "home.json",
+   "title": "Genel bakış",
+   "status": "ok",
+   "message": "",
+   "records": 776579,
+   "size_kb": 2.7
+  },
+  {
+   "file": "eda.json",
+   "title": "Keşifsel analiz",
+   "status": "ok",
+   "message": "",
+   "records": 1067371,
+   "size_kb": 55.1
+  },
+  {
+   "file": "filters.json",
+   "title": "Ülke ve tarih filtresi verisi",
+   "status": "ok",
+   "message": "",
+   "records": 25510,
+   "size_kb": 589.5
+  },
+  {
+   "file": "segments.json",
+   "title": "Müşteri segmentleri",
+   "status": "ok",
+   "message": "",
+   "records": 5852,
+   "size_kb": 73.0
+  },
+  {
+   "file": "segment_customers.json",
+   "title": "Segment müşteri listeleri",
+   "status": "ok",
+   "message": "",
+   "records": 400,
+   "size_kb": 58.8
+  },
+  {
+   "file": "churn.json",
+   "title": "Churn ve risk",
+   "status": "ok",
+   "message": "",
+   "records": 4261,
+   "size_kb": 23.6
+  },
+  {
+   "file": "retention.json",
+   "title": "Elde tutma analizi",
+   "status": "ok",
+   "message": "",
+   "records": 4261,
+   "size_kb": 31.3
+  },
+  {
+   "file": "churn_customers.json",
+   "title": "Kampanya simülatörü ve müşteri listeleri",
+   "status": "ok",
+   "message": "",
+   "records": 4261,
+   "size_kb": 607.9
+  },
+  {
+   "file": "trends.json",
+   "title": "Trend Radar",
+   "status": "ok",
+   "message": "Ürün verisi yok: 0 gün var, 3 gün gerekiyor.",
+   "records": 4608,
+   "size_kb": 21.5
+  },
+  {
+   "file": "trend_series.json",
+   "title": "Google Trends serileri",
+   "status": "ok",
+   "message": "",
+   "records": 4608,
+   "size_kb": 82.9
+  },
+  {
+   "file": "recommendations.json",
+   "title": "Ne satmalıyım",
+   "status": "ok",
+   "message": "",
+   "records": 100,
+   "size_kb": 33.5
+  },
+  {
+   "file": "trendyol.json",
+   "title": "Trendyol mağaza analizi",
+   "status": "ok",
+   "message": "",
+   "records": 2003,
+   "size_kb": 12.8
+  },
+  {
+   "file": "research.json",
+   "title": "Araştırma soruları",
+   "status": "ok",
+   "message": "",
+   "records": 5852,
+   "size_kb": 114.9
+  },
+  {
+   "file": "method.json",
+   "title": "Veri ve yöntem",
+   "status": "ok",
+   "message": "",
+   "records": 15,
+   "size_kb": 3.8
+  }
+ ],
+ "segment_colors": {
+  "Şampiyonlar": "#009E73",
+  "Risk Altında": "#D55E00",
+  "Yeni / Potansiyel": "#0072B2",
+  "Kaybedilmiş": "#8C8C8C"
+ },
+ "segment_order": [
+  "Şampiyonlar",
+  "Risk Altında",
+  "Yeni / Potansiyel",
+  "Kaybedilmiş"
+ ],
+ "scope": "UCI Online Retail II, 01.12.2009 – 09.12.2011"
+}

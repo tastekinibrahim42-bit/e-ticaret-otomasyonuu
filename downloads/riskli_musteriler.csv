@@ -1,0 +1,840 @@
+﻿Müşteri;Segment;Churn olasılığı;Son 12 ay harcama (GBP);Beklenen 12 ay gelir (GBP);Risk altındaki gelir (GBP);Neden 1;Neden 2;Neden 3;Önerilen aksiyon
+15749;Risk Altında;0,682;44534,300;23540,646;16044,481;235 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Kişisel temas kur
+13135;Risk Altında;0,746;3096,000;2763,042;2061,956;196 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;İndirim teklif et
+12754;Risk Altında;0,680;3010,740;2358,811;1603,418;235 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Kişisel temas kur
+16597;Yeni / Potansiyel;0,726;90,040;1313,165;953,190;yalnızca 1 siparişi var;toplam harcaması 90 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+17942;Yeni / Potansiyel;0,748;77,500;1261,207;943,896;yalnızca 1 siparişi var;toplam harcaması 78 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+12770;Risk Altında;0,738;1351,450;1270,939;938,306;210 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;İndirim teklif et
+16789;Yeni / Potansiyel;0,745;80,800;1244,807;927,262;yalnızca 1 siparişi var;toplam harcaması 81 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+12442;Yeni / Potansiyel;0,696;144,060;1331,470;926,517;yalnızca 1 siparişi var;toplam harcaması 144 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+18015;Yeni / Potansiyel;0,705;120,030;1313,165;925,642;yalnızca 1 siparişi var;toplam harcaması 120 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13436;Yeni / Potansiyel;0,669;196,890;1369,689;916,963;yalnızca 1 siparişi var;toplam harcaması 197 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14578;Yeni / Potansiyel;0,688;168,630;1331,470;916,104;yalnızca 1 siparişi var;toplam harcaması 169 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+12367;Yeni / Potansiyel;0,697;150,900;1313,165;915,738;yalnızca 1 siparişi var;toplam harcaması 151 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+12587;Yeni / Potansiyel;0,712;104,000;1261,207;897,702;yalnızca 1 siparişi var;toplam harcaması 104 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+16528;Yeni / Potansiyel;0,672;244,410;1331,470;894,712;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 244 £;Kişisel temas kur
+12650;Yeni / Potansiyel;0,669;242,440;1331,470;890,190;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 242 £;Kişisel temas kur
+14935;Risk Altında;0,702;1784,710;1267,132;889,078;297 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Kişisel temas kur
+18184;Yeni / Potansiyel;0,771;49,800;1141,142;879,882;toplam harcaması 50 £;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13560;Yeni / Potansiyel;0,692;171,420;1261,207;872,827;yalnızca 1 siparişi var;toplam harcaması 171 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13017;Yeni / Potansiyel;0,687;204,000;1261,207;866,261;yalnızca 1 siparişi var;toplam harcaması 204 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14349;Yeni / Potansiyel;0,710;133,500;1213,277;861,561;yalnızca 1 siparişi var;toplam harcaması 134 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+15904;Yeni / Potansiyel;0,692;164,680;1244,807;861,288;yalnızca 1 siparişi var;toplam harcaması 165 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+12966;Yeni / Potansiyel;0,698;160,180;1228,836;857,754;yalnızca 1 siparişi var;toplam harcaması 160 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13188;Yeni / Potansiyel;0,713;114,600;1198,115;854,749;yalnızca 1 siparişi var;toplam harcaması 115 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+12558;Yeni / Potansiyel;0,669;269,960;1261,207;844,219;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 270 £;İade geçmişini incele, kampanya verme
+14300;Yeni / Potansiyel;0,759;43,200;1101,906;836,358;toplam harcaması 43 £;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14946;Yeni / Potansiyel;0,717;100,900;1154,861;827,679;yalnızca 1 siparişi var;toplam harcaması 101 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+17885;Yeni / Potansiyel;0,698;156,340;1183,335;826,044;yalnızca 1 siparişi var;toplam harcaması 156 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14601;Yeni / Potansiyel;0,679;213,960;1213,277;824,209;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 214 £;Kişisel temas kur
+15790;Yeni / Potansiyel;0,678;218,750;1213,277;822,679;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 219 £;Kişisel temas kur
+13349;Yeni / Potansiyel;0,676;197,320;1213,277;820,771;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 197 £;Kişisel temas kur
+13638;Yeni / Potansiyel;0,719;122,640;1141,142;820,312;yalnızca 1 siparişi var;toplam harcaması 123 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+15783;Yeni / Potansiyel;0,676;246,300;1213,277;819,636;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 246 £;Kişisel temas kur
+15657;Kaybedilmiş;0,771;30,000;1053,674;812,380;toplam harcaması 30 £;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+18249;Yeni / Potansiyel;0,722;95,340;1114,676;804,520;yalnızca 1 siparişi var;toplam harcaması 95 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+12660;Yeni / Potansiyel;0,670;227,100;1198,115;802,832;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 227 £;Kişisel temas kur
+17297;Yeni / Potansiyel;0,716;128,180;1114,676;797,818;yalnızca 1 siparişi var;toplam harcaması 128 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+17385;Yeni / Potansiyel;0,689;256,110;1154,861;796,204;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 256 £;Kişisel temas kur
+12984;Yeni / Potansiyel;0,718;97,500;1101,906;790,842;yalnızca 1 siparişi var;toplam harcaması 98 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+17600;Yeni / Potansiyel;0,708;161,670;1114,676;788,715;yalnızca 1 siparişi var;toplam harcaması 162 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+16482;Yeni / Potansiyel;0,687;220,620;1141,142;783,406;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 221 £;Kişisel temas kur
+13160;Yeni / Potansiyel;0,740;91,800;1053,674;779,643;yalnızca 1 siparişi var;toplam harcaması 92 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14641;Yeni / Potansiyel;0,725;110,460;1065,324;771,994;yalnızca 1 siparişi var;toplam harcaması 110 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+17253;Yeni / Potansiyel;0,700;178,260;1101,906;770,958;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 178 £;Kişisel temas kur
+17247;Yeni / Potansiyel;0,675;280,090;1141,142;769,967;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 280 £;Kişisel temas kur
+13322;Yeni / Potansiyel;0,690;199,480;1114,676;768,815;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 199 £;Kişisel temas kur
+12618;Yeni / Potansiyel;0,720;137,310;1065,324;767,541;yalnızca 1 siparişi var;toplam harcaması 137 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14860;Yeni / Potansiyel;0,704;170,320;1089,431;767,299;yalnızca 1 siparişi var;toplam harcaması 170 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14424;Yeni / Potansiyel;0,683;322,080;1114,676;761,311;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 322 £;Kişisel temas kur
+17010;Yeni / Potansiyel;0,690;195,360;1101,906;760,562;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 195 £;Kişisel temas kur
+15435;Yeni / Potansiyel;0,719;149,290;1053,674;758,085;yalnızca 1 siparişi var;toplam harcaması 149 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14362;Yeni / Potansiyel;0,718;151,500;1053,674;756,781;yalnızca 1 siparişi var;toplam harcaması 152 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+15567;Yeni / Potansiyel;0,687;186,010;1101,906;756,731;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 186 £;Kişisel temas kur
+17650;Yeni / Potansiyel;0,709;166,080;1065,324;754,916;yalnızca 1 siparişi var;toplam harcaması 166 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14881;Yeni / Potansiyel;0,693;255,400;1089,431;754,864;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 255 £;Kişisel temas kur
+12702;Yeni / Potansiyel;0,691;201,000;1089,431;752,790;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 201 £;Kişisel temas kur
+15419;Yeni / Potansiyel;0,729;135,860;1031,134;751,182;yalnızca 1 siparişi var;toplam harcaması 136 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+16953;Kaybedilmiş;0,775;20,800;969,039;751,118;toplam harcaması 21 £;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+12659;Yeni / Potansiyel;0,761;73,680;978,855;744,815;toplam harcaması 74 £;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+17636;Yeni / Potansiyel;0,683;285,560;1089,431;744,038;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 286 £;Kişisel temas kur
+15168;Yeni / Potansiyel;0,728;106,560;1020,228;742,526;yalnızca 1 siparişi var;toplam harcaması 107 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+17904;Yeni / Potansiyel;0,697;181,070;1065,324;742,385;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 181 £;Kişisel temas kur
+12938;Yeni / Potansiyel;0,727;114,140;1020,228;742,161;yalnızca 1 siparişi var;toplam harcaması 114 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14661;Yeni / Potansiyel;0,729;107,950;1009,554;736,456;yalnızca 1 siparişi var;toplam harcaması 108 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+17538;Yeni / Potansiyel;0,721;98,420;1020,228;736,014;yalnızca 1 siparişi var;toplam harcaması 98 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13170;Yeni / Potansiyel;0,727;108,810;1009,554;734,079;yalnızca 1 siparişi var;toplam harcaması 109 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13828;Yeni / Potansiyel;0,694;209,490;1053,674;731,659;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 209 £;Kişisel temas kur
+17896;Yeni / Potansiyel;0,699;256,320;1042,280;728,676;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 256 £;Kişisel temas kur
+14666;Yeni / Potansiyel;0,705;179,950;1031,134;726,779;yalnızca 1 siparişi var;toplam harcaması 180 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13926;Yeni / Potansiyel;0,695;223,850;1042,280;724,725;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 224 £;Kişisel temas kur
+17831;Kaybedilmiş;0,768;35,400;940,758;722,320;toplam harcaması 35 £;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+15758;Yeni / Potansiyel;0,699;205,250;1031,134;720,267;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 205 £;Kişisel temas kur
+13449;Yeni / Potansiyel;0,691;291,880;1042,280;719,992;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 292 £;Kişisel temas kur
+17153;Yeni / Potansiyel;0,698;213,780;1031,134;719,532;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 214 £;Kişisel temas kur
+18209;Yeni / Potansiyel;0,727;139,100;988,875;719,198;yalnızca 1 siparişi var;toplam harcaması 139 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13603;Yeni / Potansiyel;0,709;164,340;1009,554;715,623;yalnızca 1 siparişi var;toplam harcaması 164 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+15556;Yeni / Potansiyel;0,693;279,770;1031,134;714,172;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 280 £;Kişisel temas kur
+15463;Yeni / Potansiyel;0,728;126,140;978,855;712,836;yalnızca 1 siparişi var;toplam harcaması 126 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+17791;Yeni / Potansiyel;0,727;106,100;978,855;711,432;yalnızca 1 siparişi var;toplam harcaması 106 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+18014;Yeni / Potansiyel;0,719;154,270;988,875;710,888;yalnızca 1 siparişi var;toplam harcaması 154 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13522;Yeni / Potansiyel;0,730;125,800;969,039;707,408;yalnızca 1 siparişi var;toplam harcaması 126 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13938;Kaybedilmiş;0,766;71,660;922,818;707,164;toplam harcaması 72 £;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+16516;Yeni / Potansiyel;0,727;101,700;969,039;704,091;yalnızca 1 siparişi var;toplam harcaması 102 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13146;Yeni / Potansiyel;0,695;228,910;1009,554;701,895;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 229 £;Kişisel temas kur
+14789;Yeni / Potansiyel;0,700;197,640;988,875;692,391;yalnızca 1 siparişi var;toplam harcaması 198 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+18274;Yeni / Potansiyel;0,713;175,920;969,039;690,826;yalnızca 1 siparişi var;toplam harcaması 176 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;İade geçmişini incele, kampanya verme
+15692;Yeni / Potansiyel;0,698;191,040;988,875;690,165;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 191 £;Kişisel temas kur
+17793;Yeni / Potansiyel;0,676;300,340;1020,228;689,239;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 300 £;Kişisel temas kur
+12893;Yeni / Potansiyel;0,711;176,550;969,039;688,726;yalnızca 1 siparişi var;toplam harcaması 177 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14174;Yeni / Potansiyel;0,730;134,460;940,758;686,996;yalnızca 1 siparişi var;toplam harcaması 134 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+15017;Yeni / Potansiyel;0,730;125,580;940,758;686,498;yalnızca 1 siparişi var;toplam harcaması 126 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14073;Yeni / Potansiyel;0,721;151,040;949,997;685,125;yalnızca 1 siparişi var;toplam harcaması 151 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14863;Yeni / Potansiyel;0,695;266,760;978,855;680,578;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 267 £;Kişisel temas kur
+18117;Yeni / Potansiyel;0,667;314,400;1020,228;680,567;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 314 £;Kişisel temas kur
+14974;Kaybedilmiş;0,745;89,940;905,561;674,505;yalnızca 1 siparişi var;toplam harcaması 90 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+15526;Yeni / Potansiyel;0,712;148,440;940,758;669,962;toplam harcaması 148 £;toplam 2 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+16698;Risk Altında;0,695;1998,000;959,094;666,584;226 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Kişisel temas kur
+16337;Yeni / Potansiyel;0,728;151,050;914,107;665,469;yalnızca 1 siparişi var;toplam harcaması 151 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14098;Yeni / Potansiyel;0,727;147,350;914,107;664,778;yalnızca 1 siparişi var;toplam harcaması 147 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+18105;Kaybedilmiş;0,730;113,480;905,561;660,748;yalnızca 1 siparişi var;toplam harcaması 113 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+14345;Kaybedilmiş;0,731;108,980;897,176;656,138;yalnızca 1 siparişi var;toplam harcaması 109 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+13532;Yeni / Potansiyel;0,697;210,310;940,758;655,610;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 210 £;Kişisel temas kur
+12532;Yeni / Potansiyel;0,673;313,830;969,039;651,805;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 314 £;Kişisel temas kur
+13697;Yeni / Potansiyel;0,726;151,300;897,176;651,708;yalnızca 1 siparişi var;toplam harcaması 151 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+17947;Yeni / Potansiyel;0,716;176,680;905,561;648,714;yalnızca 1 siparişi var;toplam harcaması 177 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+15153;Yeni / Potansiyel;0,675;329,250;959,422;647,788;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 329 £;Kişisel temas kur
+14485;Yeni / Potansiyel;0,715;162,800;897,176;641,725;yalnızca 1 siparişi var;toplam harcaması 163 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Kişisel temas kur
+16914;Yeni / Potansiyel;0,698;183,760;914,107;638,128;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 184 £;Kişisel temas kur
+13271;Yeni / Potansiyel;0,700;211,490;905,561;634,144;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 211 £;Kişisel temas kur
+16318;Yeni / Potansiyel;0,682;328,150;922,818;629,798;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 328 £;Kişisel temas kur
+15010;Yeni / Potansiyel;0,681;308,940;922,818;628,669;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 309 £;Kişisel temas kur
+12544;Yeni / Potansiyel;0,676;316,700;914,107;618,151;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 317 £;Kişisel temas kur
+14528;Yeni / Potansiyel;0,675;364,220;905,561;611,297;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 364 £;Kişisel temas kur
+18164;Yeni / Potansiyel;0,673;399,650;905,561;609,333;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 400 £;Kişisel temas kur
+16971;Yeni / Potansiyel;0,675;357,210;897,176;605,882;yalnızca 1 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam harcaması 357 £;Kişisel temas kur
+14582;Kaybedilmiş;0,668;114,110;880,870;588,699;yalnızca 1 siparişi var;toplam harcaması 114 £;son 3 ayda yalnızca 114 £ harcadı;Kişisel temas kur
+17895;Kaybedilmiş;0,679;95,450;850,001;577,191;toplam harcaması 95 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 95 £ harcadı;Kişisel temas kur
+13366;Kaybedilmiş;0,712;56,160;807,608;574,855;toplam harcaması 56 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 56 £ harcadı;Kişisel temas kur
+14245;Risk Altında;0,669;1693,450;845,402;565,762;219 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Kişisel temas kur
+13182;Kaybedilmiş;0,670;121,180;842,624;564,435;yalnızca 1 siparişi var;toplam harcaması 121 £;son 3 ayda yalnızca 121 £ harcadı;Kişisel temas kur
+15844;Kaybedilmiş;0,671;130,740;835,376;560,143;yalnızca 1 siparişi var;toplam harcaması 131 £;son 3 ayda yalnızca 131 £ harcadı;Kişisel temas kur
+18019;Kaybedilmiş;0,698;38,450;800,956;559,030;toplam harcaması 38 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 38 £ harcadı;Düşük maliyetli e-posta gönder
+17836;Kaybedilmiş;0,668;109,830;828,254;553,055;yalnızca 1 siparişi var;toplam harcaması 110 £;son 3 ayda yalnızca 110 £ harcadı;Kişisel temas kur
+14920;Risk Altında;0,699;977,770;781,689;546,770;212 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 353 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17986;Kaybedilmiş;0,709;20,800;769,298;545,652;toplam harcaması 21 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 21 £ harcadı;Düşük maliyetli e-posta gönder
+15836;Kaybedilmiş;0,669;137,370;807,608;540,632;yalnızca 1 siparişi var;toplam harcaması 137 £;son 3 ayda yalnızca 137 £ harcadı;Kişisel temas kur
+15104;Risk Altında;0,673;993,540;803,128;540,277;196 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+15610;Kaybedilmiş;0,673;112,460;800,956;538,884;yalnızca 1 siparişi var;toplam harcaması 112 £;son 3 ayda yalnızca 112 £ harcadı;Düşük maliyetli e-posta gönder
+17148;Kaybedilmiş;0,672;124,880;800,956;538,620;yalnızca 1 siparişi var;toplam harcaması 125 £;son 3 ayda yalnızca 125 £ harcadı;Düşük maliyetli e-posta gönder
+13006;Kaybedilmiş;0,695;81,570;769,298;534,422;toplam harcaması 82 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 82 £ harcadı;Düşük maliyetli e-posta gönder
+16363;Kaybedilmiş;0,673;109,360;787,980;530,154;yalnızca 1 siparişi var;toplam harcaması 109 £;son 3 ayda yalnızca 109 £ harcadı;Düşük maliyetli e-posta gönder
+16171;Kaybedilmiş;0,698;73,200;751,493;524,168;toplam harcaması 73 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 73 £ harcadı;Düşük maliyetli e-posta gönder
+17620;Kaybedilmiş;0,695;81,440;751,493;522,054;toplam harcaması 81 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 81 £ harcadı;Düşük maliyetli e-posta gönder
+14642;Kaybedilmiş;0,681;96,120;757,334;516,076;yalnızca 1 siparişi var;toplam harcaması 96 £;son 3 ayda yalnızca 96 £ harcadı;Düşük maliyetli e-posta gönder
+14792;Kaybedilmiş;0,697;6,200;729,014;508,183;toplam harcaması 6 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 6 £ harcadı;İade geçmişini incele, kampanya verme
+12602;Kaybedilmiş;0,668;153,120;757,334;505,603;yalnızca 1 siparişi var;toplam harcaması 153 £;son 3 ayda yalnızca 153 £ harcadı;Düşük maliyetli e-posta gönder
+14027;Kaybedilmiş;0,673;104,820;745,743;502,043;yalnızca 1 siparişi var;toplam harcaması 105 £;son 3 ayda yalnızca 105 £ harcadı;Düşük maliyetli e-posta gönder
+13947;Kaybedilmiş;0,692;90,600;718,278;496,822;toplam harcaması 91 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 91 £ harcadı;Düşük maliyetli e-posta gönder
+14054;Kaybedilmiş;0,692;92,460;718,278;496,822;toplam harcaması 92 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 92 £ harcadı;Düşük maliyetli e-posta gönder
+16248;Kaybedilmiş;0,671;152,940;740,081;496,251;yalnızca 1 siparişi var;toplam harcaması 153 £;son 3 ayda yalnızca 153 £ harcadı;Düşük maliyetli e-posta gönder
+12514;Risk Altında;0,690;1017,680;718,169;495,635;267 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 374 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+13193;Kaybedilmiş;0,669;112,080;740,081;495,197;yalnızca 1 siparişi var;toplam harcaması 112 £;son 3 ayda yalnızca 112 £ harcadı;Düşük maliyetli e-posta gönder
+18033;Kaybedilmiş;0,684;93,820;718,278;491,045;toplam harcaması 94 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 94 £ harcadı;Düşük maliyetli e-posta gönder
+13876;Kaybedilmiş;0,673;122,700;729,014;490,910;yalnızca 1 siparişi var;toplam harcaması 123 £;son 3 ayda yalnızca 123 £ harcadı;Düşük maliyetli e-posta gönder
+17030;Kaybedilmiş;0,670;146,870;729,014;488,414;yalnızca 1 siparişi var;toplam harcaması 147 £;son 3 ayda yalnızca 147 £ harcadı;Düşük maliyetli e-posta gönder
+15937;Kaybedilmiş;0,672;145,350;723,606;486,162;yalnızca 1 siparişi var;toplam harcaması 145 £;son 3 ayda yalnızca 145 £ harcadı;Düşük maliyetli e-posta gönder
+13095;Kaybedilmiş;0,700;74,400;692,791;484,929;toplam harcaması 74 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 74 £ harcadı;Düşük maliyetli e-posta gönder
+16106;Kaybedilmiş;0,673;108,380;718,278;483,259;yalnızca 1 siparişi var;toplam harcaması 108 £;son 3 ayda yalnızca 108 £ harcadı;Düşük maliyetli e-posta gönder
+13483;Kaybedilmiş;0,672;140,340;718,278;482,446;yalnızca 1 siparişi var;toplam harcaması 140 £;son 3 ayda yalnızca 140 £ harcadı;Düşük maliyetli e-posta gönder
+15813;Risk Altında;0,684;1303,910;694,530;474,960;207 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+13364;Kaybedilmiş;0,674;134,960;687,912;463,601;yalnızca 1 siparişi var;toplam harcaması 135 £;son 3 ayda yalnızca 135 £ harcadı;İade geçmişini incele, kampanya verme
+17427;Kaybedilmiş;0,673;100,800;687,912;463,301;yalnızca 1 siparişi var;toplam harcaması 101 £;son 3 ayda yalnızca 101 £ harcadı;Düşük maliyetli e-posta gönder
+15744;Kaybedilmiş;0,702;34,800;660,040;463,047;toplam harcaması 35 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 35 £ harcadı;Düşük maliyetli e-posta gönder
+14109;Kaybedilmiş;0,672;144,200;683,102;459,098;yalnızca 1 siparişi var;toplam harcaması 144 £;son 3 ayda yalnızca 144 £ harcadı;Düşük maliyetli e-posta gönder
+13866;Kaybedilmiş;0,675;145,670;673,684;454,670;yalnızca 1 siparişi var;toplam harcaması 146 £;son 3 ayda yalnızca 146 £ harcadı;Düşük maliyetli e-posta gönder
+17628;Kaybedilmiş;0,702;75,750;642,696;451,101;toplam harcaması 76 £;yalnızca 1 siparişi var;son 3 ayda yalnızca 76 £ harcadı;Düşük maliyetli e-posta gönder
+12652;Kaybedilmiş;0,692;793,980;650,694;450,599;331 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+17079;Kaybedilmiş;0,675;118,800;655,616;442,791;yalnızca 1 siparişi var;toplam harcaması 119 £;son 3 ayda yalnızca 119 £ harcadı;Düşük maliyetli e-posta gönder
+14652;Kaybedilmiş;0,669;114,180;660,040;441,671;yalnızca 1 siparişi var;toplam harcaması 114 £;son 3 ayda yalnızca 114 £ harcadı;Düşük maliyetli e-posta gönder
+16878;Kaybedilmiş;0,700;13,300;630,281;441,205;yalnızca 1 siparişi var;toplam harcaması 13 £;son 3 ayda yalnızca 13 £ harcadı;İade geçmişini incele, kampanya verme
+13279;Kaybedilmiş;0,671;137,750;655,616;440,186;yalnızca 1 siparişi var;toplam harcaması 138 £;son 3 ayda yalnızca 138 £ harcadı;Düşük maliyetli e-posta gönder
+17874;Risk Altında;0,681;683,460;641,860;437,185;185 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+13130;Kaybedilmiş;0,735;64,000;592,192;435,019;toplam harcaması 64 £;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13244;Kaybedilmiş;0,715;121,740;599,432;428,395;yalnızca 1 siparişi var;toplam harcaması 122 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12814;Kaybedilmiş;0,749;85,920;568,186;425,327;yalnızca 1 siparişi var;toplam harcaması 86 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12878;Kaybedilmiş;0,695;854,990;612,022;425,187;236 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+12756;Kaybedilmiş;0,681;112,080;622,271;423,593;yalnızca 1 siparişi var;toplam harcaması 112 £;son 3 ayda yalnızca 112 £ harcadı;Düşük maliyetli e-posta gönder
+16959;Kaybedilmiş;0,681;117,350;618,343;421,345;yalnızca 1 siparişi var;toplam harcaması 117 £;son 3 ayda yalnızca 117 £ harcadı;Düşük maliyetli e-posta gönder
+16093;Kaybedilmiş;0,752;17,000;552,210;415,195;yalnızca 1 siparişi var;toplam harcaması 17 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18027;Kaybedilmiş;0,716;115,310;578,229;413,998;yalnızca 1 siparişi var;toplam harcaması 115 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17844;Kaybedilmiş;0,747;51,560;552,210;412,687;yalnızca 1 siparişi var;toplam harcaması 52 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15307;Kaybedilmiş;0,696;205,300;588,638;409,422;yalnızca 1 siparişi var;toplam harcaması 205 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15313;Kaybedilmiş;0,753;52,000;540,069;406,705;yalnızca 1 siparişi var;toplam harcaması 52 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13099;Kaybedilmiş;0,703;207,360;574,842;404,116;yalnızca 1 siparişi var;toplam harcaması 207 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15663;Kaybedilmiş;0,728;138,140;552,210;401,921;yalnızca 1 siparişi var;toplam harcaması 138 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15866;Kaybedilmiş;0,704;211,890;568,186;400,056;yalnızca 1 siparişi var;toplam harcaması 212 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17747;Kaybedilmiş;0,746;71,400;534,199;398,620;yalnızca 1 siparişi var;toplam harcaması 71 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15263;Kaybedilmiş;0,719;156,510;552,210;397,020;yalnızca 1 siparişi var;toplam harcaması 157 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18200;Kaybedilmiş;0,719;150,350;552,210;396,813;yalnızca 1 siparişi var;toplam harcaması 150 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16828;Kaybedilmiş;0,731;113,500;534,199;390,531;yalnızca 1 siparişi var;toplam harcaması 114 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12968;Kaybedilmiş;0,731;135,950;534,199;390,291;yalnızca 1 siparişi var;toplam harcaması 136 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15541;Kaybedilmiş;0,738;85,130;528,456;390,091;yalnızca 1 siparişi var;toplam harcaması 85 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13411;Kaybedilmiş;0,709;213,550;549,124;389,550;yalnızca 1 siparişi var;toplam harcaması 214 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14523;Kaybedilmiş;0,710;241,090;546,071;387,953;yalnızca 1 siparişi var;toplam harcaması 241 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14772;Kaybedilmiş;0,726;139,260;534,199;387,878;yalnızca 1 siparişi var;toplam harcaması 139 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13273;Kaybedilmiş;0,725;138,980;531,312;385,396;yalnızca 1 siparişi var;toplam harcaması 139 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12715;Kaybedilmiş;0,691;263,360;552,210;381,348;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 263 £;Düşük maliyetli e-posta gönder
+12641;Kaybedilmiş;0,724;145,900;525,631;380,419;yalnızca 1 siparişi var;toplam harcaması 146 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14196;Kaybedilmiş;0,688;335,520;552,210;379,808;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 336 £;Düşük maliyetli e-posta gönder
+16429;Kaybedilmiş;0,684;284,550;552,210;377,557;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 285 £;Düşük maliyetli e-posta gönder
+13218;Kaybedilmiş;0,755;62,640;493,969;372,769;yalnızca 1 siparişi var;toplam harcaması 63 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14406;Kaybedilmiş;0,722;156,750;514,631;371,721;yalnızca 1 siparişi var;toplam harcaması 157 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13621;Kaybedilmiş;0,710;213,850;522,837;371,057;yalnızca 1 siparişi var;toplam harcaması 214 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13645;Kaybedilmiş;0,710;252,100;511,953;363,414;yalnızca 1 siparişi var;toplam harcaması 252 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17887;Kaybedilmiş;0,743;111,350;489,062;363,304;yalnızca 1 siparişi var;toplam harcaması 111 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17331;Kaybedilmiş;0,720;175,200;504,086;362,974;yalnızca 1 siparişi var;toplam harcaması 175 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12729;Kaybedilmiş;0,683;417,010;531,312;362,934;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 417 £;Düşük maliyetli e-posta gönder
+14143;Kaybedilmiş;0,754;115,800;479,539;361,766;yalnızca 1 siparişi var;toplam harcaması 116 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16582;Kaybedilmiş;0,681;313,620;531,312;361,759;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 314 £;Düşük maliyetli e-posta gönder
+14199;Risk Altında;0,675;185,400;535,706;361,479;218 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;İndirim teklif et
+14076;Kaybedilmiş;0,733;118,670;489,062;358,282;yalnızca 1 siparişi var;toplam harcaması 119 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15438;Kaybedilmiş;0,738;156,580;484,253;357,568;yalnızca 1 siparişi var;toplam harcaması 157 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16272;Kaybedilmiş;0,684;411,700;522,837;357,481;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 412 £;Düşük maliyetli e-posta gönder
+18099;Kaybedilmiş;0,716;168,310;493,969;353,506;yalnızca 1 siparişi var;toplam harcaması 168 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16302;Kaybedilmiş;0,710;233,220;496,459;352,732;yalnızca 1 siparişi var;toplam harcaması 233 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14117;Kaybedilmiş;0,768;90,000;457,293;351,051;yalnızca 1 siparişi var;toplam harcaması 90 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14375;Risk Altında;0,670;235,560;522,934;350,387;185 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 178 günde bir alışveriş yapıyor;İndirim teklif et
+16377;Risk Altında;0,708;676,200;494,365;349,880;267 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+14259;Kaybedilmiş;0,756;120,000;461,574;349,097;yalnızca 1 siparişi var;toplam harcaması 120 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15118;Kaybedilmiş;0,729;244,800;477,217;348,122;yalnızca 1 siparişi var;toplam harcaması 245 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15776;Kaybedilmiş;0,726;241,620;479,539;348,065;yalnızca 1 siparişi var;toplam harcaması 242 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15746;Kaybedilmiş;0,721;196,880;477,217;344,187;yalnızca 1 siparişi var;toplam harcaması 197 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14079;Kaybedilmiş;0,686;375,100;501,517;344,008;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 375 £;Düşük maliyetli e-posta gönder
+15508;Risk Altında;0,706;1000,270;486,002;343,119;189 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 12,3 katı;Düşük maliyetli e-posta gönder
+14100;Kaybedilmiş;0,729;191,950;470,384;342,915;yalnızca 1 siparişi var;toplam harcaması 192 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17693;Kaybedilmiş;0,723;200,470;470,384;339,956;yalnızca 1 siparişi var;toplam harcaması 200 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12967;Risk Altında;0,725;292,500;468,256;339,537;358 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 28,6 katı;Düşük maliyetli e-posta gönder
+12750;Kaybedilmiş;0,685;275,880;491,503;336,643;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 276 £;Düşük maliyetli e-posta gönder
+17499;Risk Altında;0,696;622,880;482,608;335,880;289 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 272 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17939;Kaybedilmiş;0,786;99,140;425,730;334,823;yalnızca 1 siparişi var;toplam harcaması 99 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16222;Risk Altında;0,685;773,550;488,534;334,475;318 gündür alışveriş yok;ortalama 403 günde bir alışveriş yapıyor;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15942;Kaybedilmiş;0,695;337,440;479,539;333,448;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 337 £;Düşük maliyetli e-posta gönder
+14351;Kaybedilmiş;0,799;51,000;416,749;332,988;yalnızca 1 siparişi var;toplam harcaması 51 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15342;Kaybedilmiş;0,681;406,090;489,062;332,988;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 406 £;Düşük maliyetli e-posta gönder
+15120;Kaybedilmiş;0,691;358,820;479,539;331,568;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 359 £;Düşük maliyetli e-posta gönder
+13398;Kaybedilmiş;0,738;457,340;448,293;330,973;192 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 256 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+16643;Kaybedilmiş;0,695;487,510;475,581;330,417;245 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+15578;Kaybedilmiş;0,785;127,100;420,295;329,788;yalnızca 1 siparişi var;toplam harcaması 127 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12548;Kaybedilmiş;0,797;67,200;413,262;329,523;yalnızca 1 siparişi var;toplam harcaması 67 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15537;Kaybedilmiş;0,787;110,920;418,514;329,472;yalnızca 1 siparişi var;toplam harcaması 111 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15895;Kaybedilmiş;0,740;179,170;444,919;329,251;yalnızca 1 siparişi var;toplam harcaması 179 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13678;Kaybedilmiş;0,744;232,600;440,942;328,251;yalnızca 1 siparişi var;toplam harcaması 233 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15007;Kaybedilmiş;0,769;156,910;425,730;327,297;yalnızca 1 siparişi var;toplam harcaması 157 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17899;Kaybedilmiş;0,766;154,550;425,730;326,310;yalnızca 1 siparişi var;toplam harcaması 155 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16305;Kaybedilmiş;0,697;361,220;468,150;326,075;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 361 £;Düşük maliyetli e-posta gönder
+14795;Kaybedilmiş;0,788;131,450;413,262;325,771;yalnızca 1 siparişi var;toplam harcaması 131 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17053;Kaybedilmiş;0,667;498,480;486,646;324,634;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;tek alışveriş günü var, ritmi oluşmamış;Düşük maliyetli e-posta gönder
+16338;Kaybedilmiş;0,754;214,800;429,433;323,657;yalnızca 1 siparişi var;toplam harcaması 215 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16114;Kaybedilmiş;0,791;135,750;406,463;321,512;yalnızca 1 siparişi var;toplam harcaması 136 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16247;Kaybedilmiş;0,786;114,560;406,463;319,679;yalnızca 1 siparişi var;toplam harcaması 115 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16227;Risk Altında;0,670;314,220;475,338;318,659;225 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 155 günde bir alışveriş yapıyor;İndirim teklif et
+16257;Kaybedilmiş;0,803;21,950;396,677;318,586;yalnızca 1 siparişi var;toplam harcaması 22 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17891;Kaybedilmiş;0,757;203,860;420,295;318,364;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 204 £;Düşük maliyetli e-posta gönder
+12833;Kaybedilmiş;0,701;417,380;453,092;317,673;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 417 £;Düşük maliyetli e-posta gönder
+17948;Kaybedilmiş;0,706;358,560;448,968;316,778;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 359 £;Düşük maliyetli e-posta gönder
+18013;Kaybedilmiş;0,729;187,290;433,202;315,587;toplam harcaması 187 £;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+13116;Kaybedilmiş;0,673;501,140;468,150;314,960;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;138 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+14542;Kaybedilmiş;0,815;103,250;382,857;312,203;yalnızca 1 siparişi var;toplam harcaması 103 £;185 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+16581;Kaybedilmiş;0,806;105,840;387,355;312,108;yalnızca 1 siparişi var;toplam harcaması 106 £;182 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+12521;Kaybedilmiş;0,677;545,680;459,424;310,914;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;142 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+16849;Kaybedilmiş;0,815;124,570;381,381;310,681;yalnızca 1 siparişi var;toplam harcaması 125 £;186 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+13682;Kaybedilmiş;0,817;59,500;379,917;310,504;toplam harcaması 60 £;yalnızca 1 siparişi var;187 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+16963;Kaybedilmiş;0,816;110,550;379,917;310,062;yalnızca 1 siparişi var;toplam harcaması 111 £;187 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+17877;Kaybedilmiş;0,760;237,610;406,463;308,847;yalnızca 1 siparişi var;toplam harcaması 238 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15648;Kaybedilmiş;0,689;639,500;448,170;308,818;204 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+15412;Kaybedilmiş;0,762;190,530;404,798;308,643;yalnızca 1 siparişi var;toplam harcaması 191 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16659;Kaybedilmiş;0,818;39,120;377,022;308,564;toplam harcaması 39 £;yalnızca 1 siparişi var;189 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+17234;Kaybedilmiş;0,796;149,890;387,355;308,328;yalnızca 1 siparişi var;toplam harcaması 150 £;182 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+17879;Kaybedilmiş;0,764;178,520;401,510;306,640;yalnızca 1 siparişi var;toplam harcaması 179 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16113;Kaybedilmiş;0,795;161,380;385,844;306,595;yalnızca 1 siparişi var;183 gündür alışveriş yok;toplam harcaması 161 £;Düşük maliyetli e-posta gönder
+15909;Kaybedilmiş;0,763;191,940;401,510;306,327;yalnızca 1 siparişi var;toplam harcaması 192 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13618;Kaybedilmiş;0,763;177,340;401,510;306,295;yalnızca 1 siparişi var;toplam harcaması 177 £;173 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+13568;Kaybedilmiş;0,762;187,050;401,510;305,944;yalnızca 1 siparişi var;173 gündür alışveriş yok;toplam harcaması 187 £;Düşük maliyetli e-posta gönder
+14453;Kaybedilmiş;0,813;119,930;375,591;305,208;190 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 120 £;Düşük maliyetli e-posta gönder
+12922;Kaybedilmiş;0,721;405,380;422,091;304,373;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;161 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+13826;Kaybedilmiş;0,760;189,500;396,677;301,664;yalnızca 1 siparişi var;176 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14280;Kaybedilmiş;0,818;134,040;367,230;300,254;196 gündür alışveriş yok;toplam harcaması 134 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+13667;Kaybedilmiş;0,674;299,050;444,919;299,718;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;toplam harcaması 299 £;Düşük maliyetli e-posta gönder
+16483;Kaybedilmiş;0,804;139,350;372,762;299,701;192 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 139 £;Düşük maliyetli e-posta gönder
+18024;Kaybedilmiş;0,680;389,780;438,981;298,386;son 3 ayda hiç harcama yok;toplam harcaması 390 £;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+12732;Kaybedilmiş;0,758;218,260;391,960;297,272;yalnızca 1 siparişi var;179 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13811;Kaybedilmiş;0,685;519,750;433,139;296,797;183 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+12410;Risk Altında;0,677;533,330;436,481;295,424;308 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 194 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+18072;Kaybedilmiş;0,771;247,440;382,857;295,255;185 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;İade geçmişini incele, kampanya verme
+17900;Kaybedilmiş;0,785;112,200;375,591;294,888;190 gündür alışveriş yok;toplam harcaması 112 £;son 3 ayda hiç harcama yok;İade geçmişini incele, kampanya verme
+15130;Kaybedilmiş;0,722;330,110;408,142;294,854;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;169 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+17124;Kaybedilmiş;0,769;294,240;382,857;294,238;185 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14622;Kaybedilmiş;0,765;320,580;384,345;294,038;yalnızca 1 siparişi var;184 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13391;Kaybedilmiş;0,821;59,800;357,938;293,700;toplam harcaması 60 £;yalnızca 1 siparişi var;203 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+15386;Kaybedilmiş;0,769;394,140;381,381;293,319;186 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17455;Kaybedilmiş;0,819;131,700;357,938;293,205;203 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 132 £;Düşük maliyetli e-posta gönder
+16135;Kaybedilmiş;0,736;517,550;398,183;293,135;262 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 321 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+12461;Kaybedilmiş;0,673;626,880;435,111;293,005;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;154 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+15609;Kaybedilmiş;0,761;298,480;384,345;292,573;yalnızca 1 siparişi var;184 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14022;Kaybedilmiş;0,734;440,000;397,899;291,905;225 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 261 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17770;Risk Altında;0,698;1143,270;417,648;291,320;198 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+16967;Kaybedilmiş;0,771;319,020;377,022;290,497;189 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15705;Kaybedilmiş;0,805;143,100;360,544;290,404;201 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 143 £;Düşük maliyetli e-posta gönder
+15925;Kaybedilmiş;0,785;207,150;369,975;290,367;194 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13062;Kaybedilmiş;0,771;346,980;374,171;288,609;191 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14705;Kaybedilmiş;0,789;179,000;364,526;287,749;198 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14689;Kaybedilmiş;0,817;112,800;351,585;287,234;208 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 113 £;Düşük maliyetli e-posta gönder
+17263;Kaybedilmiş;0,816;63,440;351,585;286,940;208 gündür alışveriş yok;toplam harcaması 63 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+15897;Kaybedilmiş;0,774;208,590;369,975;286,385;194 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 209 £;Düşük maliyetli e-posta gönder
+14377;Kaybedilmiş;0,684;617,050;417,314;285,566;191 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+15292;Kaybedilmiş;0,787;178,390;360,544;283,809;201 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15825;Kaybedilmiş;0,703;532,940;403,147;283,511;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;172 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+14816;Kaybedilmiş;0,774;271,850;365,873;283,157;197 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18165;Kaybedilmiş;0,717;302,460;395,092;283,142;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;177 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+15507;Kaybedilmiş;0,699;475,860;404,798;283,081;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;171 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+13343;Kaybedilmiş;0,715;303,430;395,092;282,389;yalnızca 1 siparişi var;177 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13833;Kaybedilmiş;0,676;383,850;417,064;282,099;ortalama 245 günde bir alışveriş yapıyor;son 3 ayda hiç harcama yok;159 gündür alışveriş yok;İndirim teklif et
+13227;Kaybedilmiş;0,782;257,700;360,544;281,963;201 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14693;Risk Altında;0,689;172,900;409,059;281,750;264 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;İndirim teklif et
+15585;Kaybedilmiş;0,710;455,300;396,677;281,716;yalnızca 1 siparişi var;176 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18120;Kaybedilmiş;0,818;111,150;344,256;281,436;214 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 111 £;Düşük maliyetli e-posta gönder
+15668;Kaybedilmiş;0,823;76,320;340,705;280,368;217 gündür alışveriş yok;toplam harcaması 76 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+17174;Kaybedilmiş;0,823;59,900;340,705;280,258;217 gündür alışveriş yok;toplam harcaması 60 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+13737;Kaybedilmiş;0,773;339,600;361,861;279,624;200 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14393;Kaybedilmiş;0,823;67,950;339,538;279,457;218 gündür alışveriş yok;toplam harcaması 68 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+14340;Kaybedilmiş;0,822;134,700;339,538;278,943;218 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 135 £;Düşük maliyetli e-posta gönder
+16610;Kaybedilmiş;0,823;75,660;338,379;278,503;219 gündür alışveriş yok;toplam harcaması 76 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+16763;Risk Altında;0,702;611,850;396,180;278,167;198 gündür alışveriş yok;ortalama 540 günde bir alışveriş yapıyor;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16055;Kaybedilmiş;0,822;134,800;337,227;277,044;220 gündür alışveriş yok;toplam harcaması 135 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+14338;Risk Altında;0,673;588,220;411,175;276,820;161 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 188 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17277;Risk Altında;0,682;1065,350;405,124;276,495;227 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+13887;Kaybedilmiş;0,773;349,550;356,649;275,857;204 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12690;Kaybedilmiş;0,774;335,010;355,369;275,077;205 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14873;Kaybedilmiş;0,717;519,680;383,021;274,461;210 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 423 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17464;Risk Altında;0,671;289,960;408,435;274,052;ortalama 230 günde bir alışveriş yapıyor;158 gündür alışveriş yok;son 3 ayda hiç harcama yok;İndirim teklif et
+15098;Risk Altında;0,706;39916,500;387,355;273,584;182 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+14888;Kaybedilmiş;0,775;369,200;352,837;273,399;207 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12355;Risk Altında;0,733;459,400;370,800;271,952;214 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 353 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17714;Risk Altında;0,669;153,000;405,676;271,517;320 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;İndirim teklif et
+17893;Kaybedilmiş;0,818;107,210;331,588;271,355;225 gündür alışveriş yok;toplam harcaması 107 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+14222;Kaybedilmiş;0,686;683,170;395,092;271,180;yalnızca 1 siparişi var;177 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13339;Kaybedilmiş;0,746;860,120;361,861;270,086;200 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13166;Kaybedilmiş;0,690;417,200;390,498;269,376;283 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16230;Kaybedilmiş;0,695;542,030;386,809;268,845;189 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+15063;Kaybedilmiş;0,777;370,800;345,456;268,371;213 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16457;Kaybedilmiş;0,789;208,360;339,538;267,990;218 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13990;Kaybedilmiş;0,775;311,300;345,456;267,622;213 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18183;Kaybedilmiş;0,692;632,070;386,035;267,202;227 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+17394;Kaybedilmiş;0,789;203,870;338,379;267,141;219 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13229;Kaybedilmiş;0,803;160,950;331,588;266,286;225 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 161 £;Düşük maliyetli e-posta gönder
+14288;Kaybedilmiş;0,770;426,600;345,456;266,069;213 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16319;Kaybedilmiş;0,777;404,400;340,705;264,681;217 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12506;Kaybedilmiş;0,817;73,500;324,004;264,647;232 gündür alışveriş yok;toplam harcaması 74 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+13731;Kaybedilmiş;0,701;610,590;376,547;264,098;219 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+14697;Kaybedilmiş;0,777;188,610;339,538;263,795;218 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 189 £;Düşük maliyetli e-posta gönder
+15333;Kaybedilmiş;0,750;1028,560;351,585;263,545;208 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17970;Kaybedilmiş;0,757;562,790;347,881;263,364;211 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12590;Risk Altında;0,755;9341,260;347,881;262,818;211 gündür alışveriş yok;son 3 ayda hiç harcama yok;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+16545;Kaybedilmiş;0,672;339,300;390,037;262,245;ortalama 211 günde bir alışveriş yapıyor;son 3 ayda hiç harcama yok;toplam 2 siparişi var;İndirim teklif et
+13572;Kaybedilmiş;0,737;1384,250;355,369;261,734;205 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13120;Kaybedilmiş;0,823;30,600;317,776;261,531;238 gündür alışveriş yok;toplam harcaması 31 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+17458;Yeni / Potansiyel;0,683;316,500;383,118;261,523;ortalama 366 günde bir alışveriş yapıyor;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+18133;Kaybedilmiş;0,753;931,500;346,664;261,150;212 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15919;Yeni / Potansiyel;0,673;311,610;388,063;261,001;ortalama 349 günde bir alışveriş yapıyor;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16449;Kaybedilmiş;0,676;707,690;385,827;260,899;197 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16116;Kaybedilmiş;0,750;612,780;347,881;260,883;211 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13235;Kaybedilmiş;0,752;1031,070;346,664;260,679;212 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16965;Kaybedilmiş;0,789;192,070;330,482;260,592;226 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14149;Kaybedilmiş;0,772;446,620;337,227;260,268;220 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12622;Kaybedilmiş;0,803;162,100;324,004;260,088;232 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17670;Kaybedilmiş;0,788;205,700;329,385;259,489;227 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16617;Kaybedilmiş;0,804;151,850;320,859;258,041;235 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 152 £;Düşük maliyetli e-posta gönder
+16697;Kaybedilmiş;0,818;112,750;314,751;257,411;241 gündür alışveriş yok;toplam harcaması 113 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+17040;Kaybedilmiş;0,672;449,730;382,890;257,301;ortalama 413 günde bir alışveriş yapıyor;toplam 2 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17443;Kaybedilmiş;0,760;534,240;338,379;257,129;219 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17972;Kaybedilmiş;0,816;135,190;314,751;256,951;241 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 135 £;Düşük maliyetli e-posta gönder
+13368;Risk Altında;0,677;573,400;378,097;256,085;256 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+18129;Kaybedilmiş;0,819;112,550;312,767;256,048;243 gündür alışveriş yok;toplam harcaması 113 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+17501;Kaybedilmiş;0,759;288,600;337,227;256,041;220 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16567;Kaybedilmiş;0,687;865,600;372,075;255,689;194 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16587;Kaybedilmiş;0,789;225,150;324,004;255,481;232 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12426;Risk Altında;0,696;510,730;364,564;253,701;194 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 468 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17906;Kaybedilmiş;0,820;72,900;308,873;253,279;247 gündür alışveriş yok;toplam harcaması 73 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+16957;Kaybedilmiş;0,730;416,640;346,936;253,227;239 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 417 £;Düşük maliyetli e-posta gönder
+15935;Kaybedilmiş;0,798;108,040;316,761;252,817;239 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 108 £;İade geçmişini incele, kampanya verme
+17956;Kaybedilmiş;0,823;12,750;306,962;252,631;249 gündür alışveriş yok;toplam harcaması 13 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+18213;Kaybedilmiş;0,789;232,480;319,825;252,346;236 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17367;Kaybedilmiş;0,792;167,550;317,776;251,721;238 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15891;Kaybedilmiş;0,761;509,130;330,482;251,337;226 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13221;Kaybedilmiş;0,669;844,860;375,155;250,848;240 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+17120;Kaybedilmiş;0,775;307,460;322,949;250,436;233 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13841;Kaybedilmiş;0,823;85,000;304,141;250,419;252 gündür alışveriş yok;toplam harcaması 85 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+16162;Kaybedilmiş;0,823;37,400;304,141;250,411;252 gündür alışveriş yok;toplam harcaması 37 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+15517;Kaybedilmiş;0,774;267,030;322,949;250,089;233 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16097;Kaybedilmiş;0,791;185,050;315,753;249,818;240 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15225;Kaybedilmiş;0,776;409,400;321,901;249,670;234 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17548;Risk Altında;0,667;103,300;373,572;249,264;233 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+17775;Kaybedilmiş;0,824;56,400;302,288;248,963;254 gündür alışveriş yok;toplam harcaması 56 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+17574;Kaybedilmiş;0,793;185,650;313,756;248,665;242 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17697;Kaybedilmiş;0,776;338,950;319,825;248,171;236 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15083;Kaybedilmiş;0,824;88,200;300,458;247,431;256 gündür alışveriş yok;toplam harcaması 88 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+13570;Kaybedilmiş;0,788;239,490;312,767;246,318;243 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16144;Kaybedilmiş;0,793;175,200;309,837;245,790;246 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15424;Kaybedilmiş;0,696;383,340;351,764;244,895;254 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 209 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15178;Kaybedilmiş;0,824;40,500;296,865;244,523;260 gündür alışveriş yok;toplam harcaması 40 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+14448;Yeni / Potansiyel;0,707;375,350;345,663;244,498;ortalama 355 günde bir alışveriş yapıyor;toplam 2 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;İndirim teklif et
+12354;Kaybedilmiş;0,753;1079,400;324,004;244,082;232 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13132;Kaybedilmiş;0,824;77,300;295,980;243,785;261 gündür alışveriş yok;toplam harcaması 77 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+17102;Kaybedilmiş;0,823;25,500;295,980;243,695;261 gündür alışveriş yok;toplam harcaması 26 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+14964;Kaybedilmiş;0,789;206,210;308,873;243,620;247 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12447;Kaybedilmiş;0,777;431,490;312,767;242,871;243 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14632;Kaybedilmiş;0,823;114,560;295,100;242,739;262 gündür alışveriş yok;toplam harcaması 115 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+16431;Risk Altında;0,670;623,280;360,132;241,140;213 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+15119;Kaybedilmiş;0,775;266,400;310,808;240,852;245 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14155;Kaybedilmiş;0,823;118,750;291,634;239,887;266 gündür alışveriş yok;toplam harcaması 119 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+13185;Kaybedilmiş;0,824;71,400;290,780;239,679;267 gündür alışveriş yok;toplam harcaması 71 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+17140;Kaybedilmiş;0,774;454,120;308,873;238,997;247 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12769;Kaybedilmiş;0,752;1143,600;317,776;238,949;238 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17698;Kaybedilmiş;0,805;154,950;296,865;238,918;260 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 155 £;Düşük maliyetli e-posta gönder
+15528;Kaybedilmiş;0,788;229,330;302,288;238,335;254 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18185;Kaybedilmiş;0,776;304,250;306,962;238,193;249 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14600;Kaybedilmiş;0,672;393,330;354,389;238,149;305 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+18010;Kaybedilmiş;0,791;174,800;300,458;237,766;256 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12902;Kaybedilmiş;0,810;138,680;293,357;237,661;264 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 139 £;Düşük maliyetli e-posta gönder
+15655;Kaybedilmiş;0,759;560,670;312,767;237,281;243 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14619;Risk Altında;0,726;394,440;326,353;236,840;245 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 296 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+14747;Kaybedilmiş;0,772;328,200;306,962;236,825;249 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18224;Kaybedilmiş;0,805;158,950;294,226;236,770;263 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 159 £;Düşük maliyetli e-posta gönder
+16810;Kaybedilmiş;0,734;309,540;322,071;236,390;192 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 228 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+14476;Kaybedilmiş;0,789;193,000;299,552;236,298;257 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14886;Kaybedilmiş;0,776;364,800;304,141;236,137;252 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17701;Kaybedilmiş;0,776;417,950;304,141;236,008;252 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14536;Kaybedilmiş;0,792;170,950;297,755;235,858;259 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15147;Kaybedilmiş;0,747;623,500;315,753;235,836;240 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15448;Kaybedilmiş;0,708;494,640;332,558;235,502;312 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 362 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+13060;Kaybedilmiş;0,776;307,530;303,212;235,243;253 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14041;Kaybedilmiş;0,806;141,410;291,634;234,979;266 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 141 £;Düşük maliyetli e-posta gönder
+15049;Kaybedilmiş;0,822;121,170;285,761;234,802;273 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 121 £;Düşük maliyetli e-posta gönder
+14066;Kaybedilmiş;0,805;152,550;291,634;234,643;266 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 153 £;Düşük maliyetli e-posta gönder
+18086;Kaybedilmiş;0,823;101,340;284,941;234,499;274 gündür alışveriş yok;toplam harcaması 101 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+16142;Kaybedilmiş;0,762;535,340;306,962;233,958;249 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13716;Kaybedilmiş;0,808;138,280;289,087;233,702;269 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 138 £;Düşük maliyetli e-posta gönder
+15442;Kaybedilmiş;0,757;594,000;307,915;233,010;248 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15388;Kaybedilmiş;0,808;140,540;288,248;232,973;270 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 141 £;Düşük maliyetli e-posta gönder
+13493;Kaybedilmiş;0,715;498,630;324,900;232,199;275 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+14165;Kaybedilmiş;0,817;120,440;284,126;232,061;275 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 120 £;Düşük maliyetli e-posta gönder
+15703;Kaybedilmiş;0,791;211,500;293,357;231,957;264 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12945;Kaybedilmiş;0,719;462,950;322,071;231,477;288 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 368 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+14059;Kaybedilmiş;0,793;183,600;291,634;231,195;266 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13072;Kaybedilmiş;0,793;177,150;291,634;231,129;266 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17654;Kaybedilmiş;0,817;117,550;282,510;230,883;277 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 118 £;Düşük maliyetli e-posta gönder
+17060;Kaybedilmiş;0,791;234,240;291,634;230,618;266 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14348;Kaybedilmiş;0,777;409,570;296,865;230,590;260 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16063;Kaybedilmiş;0,776;335,320;296,865;230,364;260 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17486;Kaybedilmiş;0,776;396,870;295,980;229,777;261 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12564;Kaybedilmiş;0,776;402,900;295,980;229,645;261 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16976;Kaybedilmiş;0,788;251,520;290,780;229,170;267 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16721;Kaybedilmiş;0,776;292,470;295,100;228,974;262 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12790;Kaybedilmiş;0,729;294,920;312,829;228,000;192 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 218 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15408;Kaybedilmiş;0,775;267,180;293,357;227,283;264 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14497;Kaybedilmiş;0,708;475,370;320,754;227,125;309 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 364 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15832;Kaybedilmiş;0,751;836,790;302,288;227,052;254 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16339;Kaybedilmiş;0,818;94,050;276,997;226,705;284 gündür alışveriş yok;toplam harcaması 94 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+13216;Kaybedilmiş;0,778;333,740;290,780;226,330;267 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14633;Kaybedilmiş;0,776;344,900;291,634;226,305;266 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15457;Kaybedilmiş;0,767;237,070;295,100;226,294;262 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12735;Kaybedilmiş;0,707;689,570;319,034;225,459;315 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+13358;Kaybedilmiş;0,776;389,030;289,931;225,098;268 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17117;Kaybedilmiş;0,821;116,200;273,943;224,772;288 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 116 £;Düşük maliyetli e-posta gönder
+15397;Kaybedilmiş;0,823;94,000;273,190;224,771;289 gündür alışveriş yok;toplam harcaması 94 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+18068;Kaybedilmiş;0,823;101,700;273,190;224,731;289 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 102 £;Düşük maliyetli e-posta gönder
+16022;Kaybedilmiş;0,756;602,630;296,865;224,400;260 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15047;Kaybedilmiş;0,776;343,620;289,087;224,329;269 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16349;Kaybedilmiş;0,823;53,500;272,441;224,140;290 gündür alışveriş yok;toplam harcaması 54 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+16193;Kaybedilmiş;0,701;314,450;319,476;223,964;236 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16517;Kaybedilmiş;0,793;162,700;282,510;223,902;277 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13341;Kaybedilmiş;0,754;775,850;296,865;223,759;260 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15733;Kaybedilmiş;0,802;162,300;278,550;223,483;282 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15234;Kaybedilmiş;0,789;197,000;283,316;223,469;276 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15019;Kaybedilmiş;0,766;252,810;291,634;223,461;266 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16297;Kaybedilmiş;0,770;301,900;289,931;223,307;268 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12509;Kaybedilmiş;0,805;158,500;276,997;223,103;284 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 158 £;Düşük maliyetli e-posta gönder
+15554;Kaybedilmiş;0,789;217,200;282,510;222,767;277 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14046;Kaybedilmiş;0,802;151,590;276,997;222,131;284 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 152 £;Düşük maliyetli e-posta gönder
+14586;Kaybedilmiş;0,783;237,360;283,316;221,775;276 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13121;Kaybedilmiş;0,766;283,730;289,087;221,512;269 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13934;Kaybedilmiş;0,753;922,100;294,226;221,421;263 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13708;Kaybedilmiş;0,770;283,330;287,414;221,419;271 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17535;Kaybedilmiş;0,790;164,400;280,121;221,351;280 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14371;Kaybedilmiş;0,822;100,500;268,758;220,999;295 gündür alışveriş yok;toplam harcaması 100 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+12881;Kaybedilmiş;0,777;298,000;284,126;220,885;275 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16152;Risk Altında;0,760;1829,040;289,931;220,411;268 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16598;Kaybedilmiş;0,798;145,050;276,227;220,401;285 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 145 £;Düşük maliyetli e-posta gönder
+12818;Kaybedilmiş;0,744;1182,080;295,980;220,330;261 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12580;Risk Altında;0,735;379,700;299,726;220,314;246 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 330 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+13642;Risk Altında;0,704;312,280;312,829;220,179;215 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 217 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+16738;Kaybedilmiş;0,823;3,750;267,313;220,019;297 gündür alışveriş yok;toplam harcaması 4 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+16216;Kaybedilmiş;0,755;914,930;290,780;219,544;267 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15308;Kaybedilmiş;0,770;310,470;284,941;219,475;274 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12565;Kaybedilmiş;0,801;145,920;273,943;219,321;288 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 146 £;Düşük maliyetli e-posta gönder
+14012;Kaybedilmiş;0,776;328,800;282,510;219,273;277 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12614;Kaybedilmiş;0,775;315,600;282,510;219,036;277 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15319;Kaybedilmiş;0,788;204,500;277,771;218,896;283 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14760;Kaybedilmiş;0,818;89,200;267,313;218,683;297 gündür alışveriş yok;toplam harcaması 89 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+15589;Kaybedilmiş;0,688;478,530;317,882;218,599;255 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+16936;Yeni / Potansiyel;0,691;261,900;315,853;218,327;ortalama 360 günde bir alışveriş yapıyor;toplam 2 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Düşük maliyetli e-posta gönder
+16073;Kaybedilmiş;0,815;122,400;267,313;217,822;297 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 122 £;Düşük maliyetli e-posta gönder
+12401;Kaybedilmiş;0,824;69,300;263,069;216,697;303 gündür alışveriş yok;toplam harcaması 69 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+15087;Kaybedilmiş;0,776;306,940;279,333;216,671;281 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14386;Kaybedilmiş;0,808;142,400;268,033;216,532;296 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 142 £;Düşük maliyetli e-posta gönder
+15843;Kaybedilmiş;0,822;118,950;263,069;216,184;303 gündür alışveriş yok;toplam harcaması 119 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+18138;Kaybedilmiş;0,804;152,650;268,758;216,128;295 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 153 £;Düşük maliyetli e-posta gönder
+15753;Kaybedilmiş;0,824;79,200;262,374;216,069;304 gündür alışveriş yok;toplam harcaması 79 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+12834;Kaybedilmiş;0,775;312,380;278,550;215,953;282 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13043;Kaybedilmiş;0,755;516,420;285,761;215,863;273 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17881;Kaybedilmiş;0,822;133,350;262,374;215,700;304 gündür alışveriş yok;toplam harcaması 133 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+14603;Kaybedilmiş;0,753;660,000;284,941;214,560;274 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14438;Kaybedilmiş;0,821;131,900;260,997;214,196;306 gündür alışveriş yok;toplam harcaması 132 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+18114;Kaybedilmiş;0,786;220,100;272,441;214,176;290 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13751;Kaybedilmiş;0,777;296,250;273,943;212,865;288 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13973;Kaybedilmiş;0,774;264,700;274,700;212,727;287 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14339;Kaybedilmiş;0,699;309,520;304,367;212,693;242 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+14457;Kaybedilmiş;0,822;113,640;258,286;212,259;310 gündür alışveriş yok;toplam harcaması 114 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+17525;Risk Altında;0,673;422,700;314,921;212,043;359 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+16306;Risk Altında;0,673;564,170;315,251;212,036;213 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+16552;Kaybedilmiş;0,698;284,440;303,333;211,652;242 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 380 £;İndirim teklif et
+13345;Kaybedilmiş;0,770;339,500;274,700;211,627;287 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17859;Kaybedilmiş;0,804;141,920;262,374;210,990;304 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 142 £;Düşük maliyetli e-posta gönder
+12365;Kaybedilmiş;0,775;320,690;271,696;210,520;291 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15940;Kaybedilmiş;0,816;35,800;257,617;210,162;311 gündür alışveriş yok;toplam harcaması 36 £;yalnızca 1 siparişi var;İade geçmişini incele, kampanya verme
+12929;Kaybedilmiş;0,815;117,850;257,617;210,059;311 gündür alışveriş yok;toplam harcaması 118 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+12601;Risk Altında;0,670;487,060;313,063;209,823;189 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+16766;Risk Altında;0,733;1145,600;285,761;209,357;273 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+14036;Kaybedilmiş;0,755;626,650;276,997;209,053;284 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13932;Kaybedilmiş;0,775;307,400;269,486;208,927;294 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12591;Risk Altında;0,671;368,850;311,424;208,867;317 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+17517;Kaybedilmiş;0,802;153,940;259,634;208,211;308 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 154 £;Düşük maliyetli e-posta gönder
+16509;Kaybedilmiş;0,776;363,700;268,033;207,953;296 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12792;Kaybedilmiş;0,724;344,540;287,048;207,770;256 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 278 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15226;Kaybedilmiş;0,804;154,410;258,286;207,667;310 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 154 £;Düşük maliyetli e-posta gönder
+16834;Kaybedilmiş;0,718;413,460;289,275;207,666;227 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 447 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+12852;Kaybedilmiş;0,770;311,550;269,486;207,613;294 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12561;Kaybedilmiş;0,787;238,850;263,767;207,548;302 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15257;Kaybedilmiş;0,693;317,150;299,405;207,475;283 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;İndirim teklif et
+15634;Yeni / Potansiyel;0,699;243,550;296,523;207,245;ortalama 366 günde bir alışveriş yapıyor;toplam 2 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Düşük maliyetli e-posta gönder
+15236;Kaybedilmiş;0,775;321,050;266,596;206,685;298 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16084;Kaybedilmiş;0,776;436,180;265,883;206,402;299 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15405;Kaybedilmiş;0,728;349,100;283,190;206,246;189 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 387 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+14090;Kaybedilmiş;0,825;76,320;249,225;205,594;324 gündür alışveriş yok;toplam harcaması 76 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+12988;Kaybedilmiş;0,758;505,820;270,956;205,497;292 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12707;Kaybedilmiş;0,756;603,420;271,696;205,438;291 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15395;Kaybedilmiş;0,824;107,450;248,603;204,833;325 gündür alışveriş yok;toplam harcaması 107 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+13817;Yeni / Potansiyel;0,715;328,980;286,231;204,640;ortalama 322 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 329 £;Düşük maliyetli e-posta gönder
+16425;Kaybedilmiş;0,774;302,700;263,767;204,266;302 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17118;Kaybedilmiş;0,804;157,020;253,674;204,013;317 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 157 £;Düşük maliyetli e-posta gönder
+12414;Risk Altında;0,679;442,410;299,574;203,513;217 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+14368;Kaybedilmiş;0,805;155,000;252,387;203,111;319 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 155 £;Düşük maliyetli e-posta gönder
+16494;Kaybedilmiş;0,753;826,530;268,033;201,748;296 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16403;Kaybedilmiş;0,785;177,500;256,951;201,717;312 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12574;Kaybedilmiş;0,790;182,450;254,975;201,514;315 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15090;Kaybedilmiş;0,775;381,320;259,634;201,286;308 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16030;Kaybedilmiş;0,775;331,240;258,958;200,617;309 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18032;Kaybedilmiş;0,825;73,500;243,135;200,606;334 gündür alışveriş yok;toplam harcaması 74 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+13893;Kaybedilmiş;0,749;821,100;267,313;200,298;297 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18159;Kaybedilmiş;0,757;530,150;264,468;200,212;301 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12350;Kaybedilmiş;0,775;294,400;258,286;200,193;310 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13494;Kaybedilmiş;0,775;316,260;257,617;199,685;311 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14782;Kaybedilmiş;0,790;200,100;252,387;199,485;319 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15820;Kaybedilmiş;0,788;206,980;252,387;198,854;319 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17431;Kaybedilmiş;0,776;403,300;256,289;198,774;313 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15052;Kaybedilmiş;0,787;207,730;252,387;198,741;319 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18250;Kaybedilmiş;0,769;349,270;258,286;198,580;310 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14889;Kaybedilmiş;0,820;135,900;241,953;198,458;336 gündür alışveriş yok;toplam harcaması 136 £;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+16917;Risk Altında;0,699;391,520;283,208;198,093;276 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+17291;Kaybedilmiş;0,761;550,800;259,634;197,696;308 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12736;Kaybedilmiş;0,809;144,000;244,329;197,557;332 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 144 £;Düşük maliyetli e-posta gönder
+13506;Risk Altında;0,678;157,400;290,441;196,868;316 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 8,8 katı;Düşük maliyetli e-posta gönder
+15316;Kaybedilmiş;0,792;165,000;247,983;196,458;326 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17619;Kaybedilmiş;0,764;214,370;256,951;196,193;312 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17128;Kaybedilmiş;0,804;157,090;243,135;195,401;334 gündür alışveriş yok;yalnızca 1 siparişi var;toplam harcaması 157 £;Düşük maliyetli e-posta gönder
+15415;Kaybedilmiş;0,761;559,610;256,289;195,103;313 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17507;Kaybedilmiş;0,695;605,580;280,538;195,013;261 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+14411;Kaybedilmiş;0,750;1063,000;258,286;193,746;310 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14185;Kaybedilmiş;0,791;197,650;244,931;193,623;331 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18233;Kaybedilmiş;0,779;440,000;248,603;193,553;325 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15510;Kaybedilmiş;0,786;250,000;245,535;193,018;330 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12764;Kaybedilmiş;0,758;1693,880;254,323;192,904;316 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18056;Kaybedilmiş;0,724;363,650;266,450;192,834;288 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 330 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17715;Kaybedilmiş;0,746;326,400;258,430;192,754;200 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 392 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+13284;Kaybedilmiş;0,782;201,190;245,535;192,044;330 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17094;Kaybedilmiş;0,735;302,000;260,158;191,100;322 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 402 £;Düşük maliyetli e-posta gönder
+14052;Yeni / Potansiyel;0,704;225,360;271,135;190,853;ortalama 371 günde bir alışveriş yapıyor;toplam 2 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Düşük maliyetli e-posta gönder
+16739;Kaybedilmiş;0,679;323,000;280,001;190,043;ortalama 360 günde bir alışveriş yapıyor;176 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17569;Kaybedilmiş;0,775;344,140;244,329;189,315;332 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16850;Kaybedilmiş;0,775;332,410;243,731;188,951;333 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13328;Kaybedilmiş;0,738;1308,480;254,323;187,754;316 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15143;Kaybedilmiş;0,722;259,450;259,611;187,557;225 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+12489;Kaybedilmiş;0,775;298,930;241,953;187,504;336 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15540;Yeni / Potansiyel;0,702;213,300;266,389;187,091;ortalama 364 günde bir alışveriş yapıyor;toplam 2 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Düşük maliyetli e-posta gönder
+13385;Kaybedilmiş;0,760;534,570;246,142;186,985;329 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17403;Yeni / Potansiyel;0,671;263,920;278,352;186,669;ortalama 414 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 383 £;Düşük maliyetli e-posta gönder
+14311;Kaybedilmiş;0,744;310,260;250,070;186,067;242 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 325 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+14373;Kaybedilmiş;0,807;76,550;229,671;185,456;toplam harcaması 77 £;yalnızca 1 siparişi var;358 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+14270;Kaybedilmiş;0,757;492,650;244,931;185,347;331 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17752;Kaybedilmiş;0,808;80,640;229,142;185,058;yalnızca 1 siparişi var;toplam harcaması 81 £;359 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+16665;Kaybedilmiş;0,805;135,400;227,571;183,193;yalnızca 1 siparişi var;toplam harcaması 135 £;362 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+17795;Kaybedilmiş;0,674;342,830;270,741;182,376;179 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 343 £;Düşük maliyetli e-posta gönder
+15171;Kaybedilmiş;0,742;1289,500;244,931;181,825;331 gündür alışveriş yok;son 3 ayda hiç harcama yok;yalnızca 1 siparişi var;Düşük maliyetli e-posta gönder
+12501;Risk Altında;0,749;2025,390;241,953;181,276;336 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15464;Kaybedilmiş;0,752;1044,650;240,782;181,069;338 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12551;Kaybedilmiş;0,782;168,000;230,202;179,910;yalnızca 1 siparişi var;357 gündür alışveriş yok;toplam harcaması 168 £;Düşük maliyetli e-posta gönder
+18004;Kaybedilmiş;0,790;157,920;227,571;179,680;yalnızca 1 siparişi var;toplam harcaması 158 £;362 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+13626;Kaybedilmiş;0,668;257,230;268,799;179,514;252 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+12515;Kaybedilmiş;0,765;278,700;232,351;177,648;yalnızca 1 siparişi var;353 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13699;Kaybedilmiş;0,671;308,580;264,273;177,347;ortalama 395 günde bir alışveriş yapıyor;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+17964;Yeni / Potansiyel;0,701;201,450;252,780;177,114;ortalama 341 günde bir alışveriş yapıyor;toplam 2 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Düşük maliyetli e-posta gönder
+14501;Kaybedilmiş;0,739;251,210;238,758;176,467;183 gündür alışveriş yok;toplam harcaması 251 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15204;Kaybedilmiş;0,766;316,580;230,202;176,337;yalnızca 1 siparişi var;357 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17551;Kaybedilmiş;0,765;290,340;229,142;175,396;yalnızca 1 siparişi var;359 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15460;Kaybedilmiş;0,756;214,260;231,810;175,191;yalnızca 1 siparişi var;354 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13745;Kaybedilmiş;0,674;300,040;258,181;174,090;ortalama 384 günde bir alışveriş yapıyor;son 3 ayda hiç harcama yok;162 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+14670;Kaybedilmiş;0,687;392,860;252,542;173,409;280 gündür alışveriş yok;ortalama 452 günde bir alışveriş yapıyor;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17303;Kaybedilmiş;0,757;250,040;228,093;172,688;yalnızca 1 siparişi var;361 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16270;Kaybedilmiş;0,742;1141,240;232,351;172,356;353 gündür alışveriş yok;yalnızca 1 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15361;Risk Altında;0,671;418,920;256,078;171,866;361 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+14491;Kaybedilmiş;0,686;213,730;249,865;171,472;son 3 ayda hiç harcama yok;toplam harcaması 341 £;175 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+13706;Kaybedilmiş;0,714;330,790;238,896;170,512;302 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 324 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+14620;Kaybedilmiş;0,724;412,780;235,476;170,505;205 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 413 £;Düşük maliyetli e-posta gönder
+18176;Kaybedilmiş;0,742;476,350;229,671;170,470;yalnızca 1 siparişi var;358 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14762;Kaybedilmiş;0,758;300,520;222,302;168,511;263 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 363 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15970;Risk Altında;0,710;314,100;234,674;166,698;303 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 295 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17678;Kaybedilmiş;0,734;298,110;227,062;166,654;263 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 340 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+16778;Kaybedilmiş;0,676;245,940;244,582;165,409;toplam harcaması 246 £;ortalama 200 günde bir alışveriş yapıyor;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+13718;Kaybedilmiş;0,733;306,550;220,078;161,265;246 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 307 £;Düşük maliyetli e-posta gönder
+16829;Kaybedilmiş;0,708;197,220;227,549;160,997;ortalama 232 günde bir alışveriş yapıyor;son 3 ayda hiç harcama yok;toplam 2 siparişi var;İndirim teklif et
+16526;Kaybedilmiş;0,677;290,360;235,846;159,771;ortalama 413 günde bir alışveriş yapıyor;171 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14473;Kaybedilmiş;0,680;234,340;234,328;159,230;toplam harcaması 234 £;ortalama 208 günde bir alışveriş yapıyor;toplam 2 siparişi var;İndirim teklif et
+14727;Kaybedilmiş;0,724;268,580;219,575;158,928;274 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 272 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+14176;Risk Altında;0,691;417,350;228,697;158,098;297 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 10,6 katı;Düşük maliyetli e-posta gönder
+15115;Yeni / Potansiyel;0,676;340,110;232,495;157,188;ortalama 714 günde bir alışveriş yapıyor;alışverişlerinin %100 kadarı Kasım-Aralık'ta;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+14647;Kaybedilmiş;0,751;236,040;209,126;157,041;201 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 322 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+16178;Kaybedilmiş;0,692;197,900;224,835;155,510;ortalama 263 günde bir alışveriş yapıyor;toplam 2 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17278;Kaybedilmiş;0,769;246,040;200,837;154,411;241 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 324 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15649;Risk Altında;0,689;306,000;223,620;154,128;336 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 19,8 katı;Düşük maliyetli e-posta gönder
+15219;Kaybedilmiş;0,672;305,750;226,731;152,344;ortalama 472 günde bir alışveriş yapıyor;176 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12793;Risk Altında;0,675;357,680;224,747;151,777;334 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+15986;Yeni / Potansiyel;0,721;168,120;209,131;150,860;ortalama 351 günde bir alışveriş yapıyor;toplam 2 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;İndirim teklif et
+15433;Kaybedilmiş;0,702;533,300;212,853;149,456;213 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+12763;Kaybedilmiş;0,697;174,000;212,409;148,055;ortalama 231 günde bir alışveriş yapıyor;toplam 2 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14985;Kaybedilmiş;0,705;292,010;204,740;144,443;198 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 292 £;Düşük maliyetli e-posta gönder
+16433;Yeni / Potansiyel;0,668;184,260;215,362;143,850;ortalama 380 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 385 £;Düşük maliyetli e-posta gönder
+13837;Kaybedilmiş;0,725;266,590;198,113;143,705;211 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 267 £;Düşük maliyetli e-posta gönder
+14806;Kaybedilmiş;0,685;193,390;209,392;143,390;ortalama 364 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 303 £;Düşük maliyetli e-posta gönder
+12831;Kaybedilmiş;0,714;215,050;200,329;143,121;262 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 451 £;Düşük maliyetli e-posta gönder
+17772;Yeni / Potansiyel;0,668;173,450;211,295;141,233;ortalama 382 günde bir alışveriş yapıyor;toplam harcaması 361 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Düşük maliyetli e-posta gönder
+16990;Kaybedilmiş;0,753;179,000;186,663;140,604;218 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;İndirim teklif et
+15458;Yeni / Potansiyel;0,727;161,640;193,019;140,375;ortalama 377 günde bir alışveriş yapıyor;toplam 2 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;İndirim teklif et
+17383;Yeni / Potansiyel;0,675;193,390;207,316;139,973;ortalama 449 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 304 £;Düşük maliyetli e-posta gönder
+14570;Kaybedilmiş;0,688;217,210;203,024;139,599;280 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 163 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17223;Kaybedilmiş;0,668;124,050;208,819;139,568;310 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+15918;Risk Altında;0,680;334,230;204,951;139,400;190 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 220 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+16832;Risk Altında;0,672;199,150;207,107;139,164;184 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 418 £;İndirim teklif et
+13739;Yeni / Potansiyel;0,684;216,900;202,243;138,246;ortalama 509 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 292 £;Düşük maliyetli e-posta gönder
+18191;Kaybedilmiş;0,724;207,800;190,457;137,834;261 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 216 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+16448;Kaybedilmiş;0,768;182,990;178,519;137,158;198 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 273 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+18278;Yeni / Potansiyel;0,672;173,900;203,126;136,425;ortalama 331 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 414 £;Düşük maliyetli e-posta gönder
+15041;Kaybedilmiş;0,727;179,930;186,747;135,784;ortalama 274 günde bir alışveriş yapıyor;son 3 ayda hiç harcama yok;170 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+13496;Yeni / Potansiyel;0,672;653,330;201,381;135,246;ortalama 349 günde bir alışveriş yapıyor;toplam 2 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Düşük maliyetli e-posta gönder
+17187;Kaybedilmiş;0,756;203,950;178,930;135,236;226 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 300 günde bir alışveriş yapıyor;İndirim teklif et
+17110;Kaybedilmiş;0,682;163,300;197,480;134,645;165 gündür alışveriş yok;ortalama 222 günde bir alışveriş yapıyor;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16808;Kaybedilmiş;0,687;288,420;195,725;134,430;toplam harcaması 288 £;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+13420;Kaybedilmiş;0,667;159,850;201,429;134,425;toplam harcaması 160 £;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+15545;Yeni / Potansiyel;0,686;153,640;195,219;133,924;ortalama 317 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 289 £;Düşük maliyetli e-posta gönder
+17923;Kaybedilmiş;0,674;207,500;198,765;133,917;282 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+15881;Risk Altında;0,687;501,390;194,667;133,789;312 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+15683;Kaybedilmiş;0,685;193,750;194,582;133,365;ortalama 356 günde bir alışveriş yapıyor;toplam 2 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17334;Kaybedilmiş;0,678;307,020;195,805;132,769;302 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+17843;Kaybedilmiş;0,724;197,730;183,193;132,545;303 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 313 £;Düşük maliyetli e-posta gönder
+16484;Kaybedilmiş;0,671;404,300;197,531;132,522;son 3 ayda hiç harcama yok;173 gündür alışveriş yok;toplam harcaması 404 £;Düşük maliyetli e-posta gönder
+16315;Kaybedilmiş;0,736;226,370;179,342;132,078;330 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 403 £;Düşük maliyetli e-posta gönder
+16323;Kaybedilmiş;0,769;207,500;171,357;131,711;196 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 381 günde bir alışveriş yapıyor;İndirim teklif et
+17286;Yeni / Potansiyel;0,713;151,370;182,515;130,050;ortalama 379 günde bir alışveriş yapıyor;toplam harcaması 389 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Düşük maliyetli e-posta gönder
+17556;Kaybedilmiş;0,715;157,900;180,586;129,107;205 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 301 £;Düşük maliyetli e-posta gönder
+15346;Kaybedilmiş;0,691;252,420;185,964;128,594;332 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+13712;Kaybedilmiş;0,729;228,840;176,145;128,489;246 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 364 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17536;Kaybedilmiş;0,667;76,500;190,550;127,135;177 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 252 günde bir alışveriş yapıyor;İndirim teklif et
+14823;Kaybedilmiş;0,705;321,430;178,038;125,469;180 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 321 £;Düşük maliyetli e-posta gönder
+13937;Risk Altında;0,699;158,850;179,390;125,467;ortalama 233 günde bir alışveriş yapıyor;169 gündür alışveriş yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+14995;Yeni / Potansiyel;0,677;231,980;184,875;125,201;ortalama 242 günde bir alışveriş yapıyor;toplam harcaması 232 £;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+12672;Kaybedilmiş;0,740;225,900;168,433;124,706;329 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 266 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+14242;Kaybedilmiş;0,729;280,550;169,820;123,781;234 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 281 £;Düşük maliyetli e-posta gönder
+15280;Kaybedilmiş;0,687;113,120;179,013;123,041;172 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 398 £;İndirim teklif et
+13533;Kaybedilmiş;0,670;269,090;182,824;122,522;182 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 269 £;Düşük maliyetli e-posta gönder
+15661;Risk Altında;0,701;309,800;174,195;122,195;317 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 8,5 katı;Düşük maliyetli e-posta gönder
+17789;Kaybedilmiş;0,756;225,900;160,804;121,512;281 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 380 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+18280;Kaybedilmiş;0,672;180,600;180,430;121,302;277 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16378;Kaybedilmiş;0,718;362,950;168,291;120,840;247 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 363 £;Düşük maliyetli e-posta gönder
+17171;Kaybedilmiş;0,755;224,910;159,537;120,470;289 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+17946;Kaybedilmiş;0,748;149,580;160,834;120,260;233 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 150 £;Düşük maliyetli e-posta gönder
+14148;Kaybedilmiş;0,727;157,200;164,991;120,015;233 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+15262;Kaybedilmiş;0,668;178,950;179,671;119,981;323 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 419 £;İndirim teklif et
+18048;Kaybedilmiş;0,738;172,290;162,461;119,839;203 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 290 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+13187;Kaybedilmiş;0,691;236,020;169,177;116,917;337 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 328 £;Düşük maliyetli e-posta gönder
+17194;Kaybedilmiş;0,673;226,780;173,319;116,687;360 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16988;Yeni / Potansiyel;0,720;126,120;161,956;116,573;ortalama 374 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 383 £;Düşük maliyetli e-posta gönder
+12734;Kaybedilmiş;0,684;110,400;170,292;116,488;352 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;İndirim teklif et
+13885;Kaybedilmiş;0,705;506,800;164,084;115,761;189 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+14520;Yeni / Potansiyel;0,674;270,600;171,638;115,720;ortalama 289 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 271 £;Düşük maliyetli e-posta gönder
+17166;Yeni / Potansiyel;0,676;206,340;171,135;115,697;toplam harcaması 206 £;toplam 2 siparişi var;ortalama 165 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+12829;Kaybedilmiş;0,673;293,000;171,903;115,608;336 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 385 £;Düşük maliyetli e-posta gönder
+13859;Kaybedilmiş;0,708;201,160;162,234;114,897;326 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+13600;Kaybedilmiş;0,720;219,520;158,847;114,392;312 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 322 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+16997;Risk Altında;0,700;702,000;163,030;114,086;288 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+14241;Kaybedilmiş;0,747;213,700;151,172;112,893;183 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16424;Kaybedilmiş;0,722;133,560;155,917;112,648;191 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;İndirim teklif et
+16641;Kaybedilmiş;0,673;231,100;164,581;110,832;ortalama 596 günde bir alışveriş yapıyor;toplam 2 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15437;Kaybedilmiş;0,745;200,160;148,319;110,481;262 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 378 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+14162;Kaybedilmiş;0,682;289,360;160,726;109,561;toplam harcaması 289 £;son 3 ayda hiç harcama yok;173 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+16217;Kaybedilmiş;0,730;304,250;149,900;109,365;235 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 304 £;Düşük maliyetli e-posta gönder
+14494;Yeni / Potansiyel;0,677;139,560;161,465;109,245;ortalama 353 günde bir alışveriş yapıyor;toplam harcaması 401 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;İndirim teklif et
+14353;Kaybedilmiş;0,691;90,600;156,924;108,418;215 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 376 £;İndirim teklif et
+13482;Kaybedilmiş;0,758;184,640;141,482;107,314;232 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 395 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15432;Yeni / Potansiyel;0,678;171,190;158,005;107,201;ortalama 518 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 321 £;Düşük maliyetli e-posta gönder
+18212;Kaybedilmiş;0,720;216,070;147,985;106,483;326 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 351 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+13033;Kaybedilmiş;0,709;190,550;149,150;105,689;357 gündür alışveriş yok;toplam harcaması 221 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+18146;Kaybedilmiş;0,683;160,350;154,154;105,243;toplam harcaması 160 £;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+18042;Yeni / Potansiyel;0,691;165,050;151,843;104,950;ortalama 488 günde bir alışveriş yapıyor;toplam harcaması 281 £;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+15670;Kaybedilmiş;0,746;173,050;140,614;104,920;296 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 260 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17514;Kaybedilmiş;0,667;208,650;154,914;103,395;ortalama 541 günde bir alışveriş yapıyor;toplam 2 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16542;Yeni / Potansiyel;0,710;119,620;145,474;103,337;ortalama 348 günde bir alışveriş yapıyor;toplam harcaması 257 £;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16427;Kaybedilmiş;0,751;241,060;137,292;103,145;263 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 241 £;Düşük maliyetli e-posta gönder
+14972;Kaybedilmiş;0,725;114,770;141,909;102,918;toplam harcaması 145 £;ortalama 253 günde bir alışveriş yapıyor;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+12864;Kaybedilmiş;0,731;147,120;140,782;102,885;ortalama 370 günde bir alışveriş yapıyor;toplam 2 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14594;Yeni / Potansiyel;0,720;108,330;142,872;102,882;ortalama 366 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 363 £;Düşük maliyetli e-posta gönder
+13002;Kaybedilmiş;0,700;120,950;143,966;100,766;318 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 414 £;İndirim teklif et
+17781;Kaybedilmiş;0,690;188,020;141,300;97,557;toplam harcaması 188 £;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+14314;Kaybedilmiş;0,718;120,000;135,422;97,244;toplam harcaması 230 £;ortalama 324 günde bir alışveriş yapıyor;toplam 2 siparişi var;İndirim teklif et
+16405;Kaybedilmiş;0,749;167,250;129,338;96,867;302 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 167 £;Düşük maliyetli e-posta gönder
+12999;Kaybedilmiş;0,698;455,880;138,848;96,861;196 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+17219;Yeni / Potansiyel;0,709;114,230;136,061;96,424;ortalama 385 günde bir alışveriş yapıyor;toplam harcaması 259 £;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+13898;Kaybedilmiş;0,693;155,930;137,780;95,449;325 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+12974;Kaybedilmiş;0,764;144,800;124,403;95,029;197 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 368 günde bir alışveriş yapıyor;İndirim teklif et
+12851;Kaybedilmiş;0,699;131,810;135,856;94,915;ortalama 381 günde bir alışveriş yapıyor;toplam harcaması 281 £;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+14962;Kaybedilmiş;0,689;126,700;137,786;94,875;270 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 367 £;İndirim teklif et
+15374;Kaybedilmiş;0,704;168,000;134,206;94,527;ortalama 496 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 307 £;Düşük maliyetli e-posta gönder
+17274;Yeni / Potansiyel;0,697;107,820;134,721;93,951;ortalama 360 günde bir alışveriş yapıyor;toplam 2 siparişi var;alışverişlerinin %100 kadarı Kasım-Aralık'ta;Düşük maliyetli e-posta gönder
+13519;Kaybedilmiş;0,687;122,750;136,372;93,716;ortalama 364 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 343 £;Düşük maliyetli e-posta gönder
+14039;Yeni / Potansiyel;0,698;152,200;134,006;93,542;ortalama 542 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 267 £;Düşük maliyetli e-posta gönder
+14271;Kaybedilmiş;0,753;112,320;123,118;92,689;225 gündür alışveriş yok;toplam harcaması 214 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17245;Kaybedilmiş;0,750;171,450;123,200;92,431;204 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+17440;Kaybedilmiş;0,691;186,420;133,429;92,246;son 3 ayda hiç harcama yok;toplam harcaması 324 £;156 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+14208;Yeni / Potansiyel;0,669;151,740;136,970;91,634;ortalama 457 günde bir alışveriş yapıyor;toplam 2 siparişi var;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+12604;Kaybedilmiş;0,681;236,180;134,378;91,540;toplam harcaması 236 £;toplam 2 siparişi var;ortalama 182 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15135;Kaybedilmiş;0,766;139,050;119,048;91,150;239 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 317 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17026;Kaybedilmiş;0,669;121,680;135,958;90,903;toplam harcaması 176 £;185 gündür alışveriş yok;son 3 ayda hiç harcama yok;İndirim teklif et
+17542;Kaybedilmiş;0,711;170,750;127,171;90,479;269 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 372 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17301;Yeni / Potansiyel;0,678;163,240;133,323;90,458;ortalama 603 günde bir alışveriş yapıyor;toplam harcaması 294 £;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+15454;Kaybedilmiş;0,702;179,100;128,385;90,171;362 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 304 £;Düşük maliyetli e-posta gönder
+17601;Kaybedilmiş;0,691;116,010;130,170;89,962;239 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 413 £;Düşük maliyetli e-posta gönder
+15235;Risk Altında;0,737;2082,460;121,566;89,642;217 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 14,0 katı;Düşük maliyetli e-posta gönder
+15543;Kaybedilmiş;0,738;127,860;120,208;88,679;288 gündür alışveriş yok;toplam harcaması 242 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16499;Risk Altında;0,681;365,450;129,811;88,443;360 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 13,5 katı;Düşük maliyetli e-posta gönder
+14581;Yeni / Potansiyel;0,675;138,600;129,378;87,356;ortalama 528 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 410 £;Düşük maliyetli e-posta gönder
+15174;Kaybedilmiş;0,708;135,750;122,358;86,581;322 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+14082;Kaybedilmiş;0,693;182,250;124,813;86,515;364 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 413 £;Düşük maliyetli e-posta gönder
+15042;Kaybedilmiş;0,764;135,930;112,414;85,920;199 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 396 günde bir alışveriş yapıyor;İndirim teklif et
+13992;Yeni / Potansiyel;0,685;76,800;125,317;85,860;ortalama 216 günde bir alışveriş yapıyor;toplam harcaması 220 £;son 3 ayda yalnızca 77 £ harcadı;İndirim teklif et
+17660;Kaybedilmiş;0,698;178,750;122,675;85,641;ortalama 596 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 342 £;Düşük maliyetli e-posta gönder
+16006;Kaybedilmiş;0,712;101,400;118,061;84,041;211 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 333 £;Düşük maliyetli e-posta gönder
+12888;Kaybedilmiş;0,730;354,120;114,923;83,840;214 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 354 £;Düşük maliyetli e-posta gönder
+15894;Kaybedilmiş;0,701;106,810;119,617;83,793;253 gündür alışveriş yok;toplam harcaması 258 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15852;Kaybedilmiş;0,706;160,710;118,475;83,635;186 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 257 £;Düşük maliyetli e-posta gönder
+12651;Kaybedilmiş;0,712;114,000;116,243;82,717;334 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 378 £;Düşük maliyetli e-posta gönder
+12837;Kaybedilmiş;0,708;134,100;116,251;82,342;ortalama 396 günde bir alışveriş yapıyor;173 gündür alışveriş yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+15869;Kaybedilmiş;0,721;149,640;114,091;82,241;277 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 349 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15212;Kaybedilmiş;0,707;101,800;115,971;82,022;241 gündür alışveriş yok;toplam harcaması 208 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13581;Kaybedilmiş;0,732;118,000;111,618;81,676;309 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 281 £;Düşük maliyetli e-posta gönder
+12547;Kaybedilmiş;0,698;151,800;115,991;80,972;197 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 300 £;Düşük maliyetli e-posta gönder
+14981;Kaybedilmiş;0,744;102,120;108,150;80,495;246 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 373 £;Düşük maliyetli e-posta gönder
+17718;Kaybedilmiş;0,752;139,350;106,506;80,106;232 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 412 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15709;Kaybedilmiş;0,746;133,250;106,912;79,796;283 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;İndirim teklif et
+18255;Kaybedilmiş;0,703;103,300;113,279;79,621;ortalama 367 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 303 £;Düşük maliyetli e-posta gönder
+13226;Kaybedilmiş;0,694;108,210;113,524;78,733;273 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 312 £;Düşük maliyetli e-posta gönder
+12386;Kaybedilmiş;0,701;143,000;111,141;77,859;337 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 402 £;Düşük maliyetli e-posta gönder
+17062;Risk Altında;0,677;243,940;114,645;77,590;313 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 12,4 katı;Düşük maliyetli e-posta gönder
+12353;Kaybedilmiş;0,747;89,000;102,110;76,307;204 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 407 £;Düşük maliyetli e-posta gönder
+14799;Yeni / Potansiyel;0,689;157,700;110,769;76,286;ortalama 686 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 338 £;Düşük maliyetli e-posta gönder
+13144;Kaybedilmiş;0,770;110,950;98,801;76,095;toplam harcaması 135 £;332 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16812;Risk Altında;0,692;479,350;107,651;74,509;360 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 49,1 katı;Düşük maliyetli e-posta gönder
+13967;Kaybedilmiş;0,746;80,700;99,717;74,348;toplam harcaması 166 £;ortalama 251 günde bir alışveriş yapıyor;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+13651;Yeni / Potansiyel;0,704;79,200;105,462;74,242;ortalama 342 günde bir alışveriş yapıyor;toplam harcaması 212 £;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16757;Kaybedilmiş;0,733;106,830;99,587;73,010;318 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 270 £;Düşük maliyetli e-posta gönder
+17901;Yeni / Potansiyel;0,669;110,380;108,866;72,876;ortalama 492 günde bir alışveriş yapıyor;toplam harcaması 260 £;son 3 ayda yalnızca 110 £ harcadı;Düşük maliyetli e-posta gönder
+13261;Kaybedilmiş;0,706;944,100;102,436;72,288;268 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+17890;Kaybedilmiş;0,673;586,890;106,672;71,784;322 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+18227;Kaybedilmiş;0,765;93,750;93,650;71,622;217 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 267 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17359;Yeni / Potansiyel;0,695;127,860;102,993;71,530;ortalama 637 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 284 £;Düşük maliyetli e-posta gönder
+15729;Kaybedilmiş;0,684;85,000;104,419;71,431;212 gündür alışveriş yok;toplam harcaması 193 £;son 3 ayda hiç harcama yok;İndirim teklif et
+15445;Kaybedilmiş;0,762;113,500;93,244;71,097;264 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;İndirim teklif et
+13161;Kaybedilmiş;0,715;112,750;99,258;70,946;313 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16666;Yeni / Potansiyel;0,703;118,980;100,049;70,327;ortalama 602 günde bir alışveriş yapıyor;toplam harcaması 218 £;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+17217;Kaybedilmiş;0,770;113,500;91,084;70,103;234 gündür alışveriş yok;toplam harcaması 210 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+15160;Risk Altında;0,684;158,160;101,213;69,181;357 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+14483;Kaybedilmiş;0,746;137,100;92,441;68,954;281 gündür alışveriş yok;toplam harcaması 257 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+13703;Kaybedilmiş;0,730;99,500;93,381;68,205;318 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 426 £;Düşük maliyetli e-posta gönder
+16402;Kaybedilmiş;0,685;87,800;98,147;67,183;264 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 293 £;Düşük maliyetli e-posta gönder
+15256;Kaybedilmiş;0,744;98,450;89,591;66,678;toplam harcaması 170 £;ortalama 413 günde bir alışveriş yapıyor;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+13508;Kaybedilmiş;0,754;110,970;86,348;65,065;243 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 399 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15775;Kaybedilmiş;0,782;104,900;83,154;64,989;245 gündür alışveriş yok;toplam harcaması 150 £;son 3 ayda hiç harcama yok;İndirim teklif et
+15503;Kaybedilmiş;0,703;141,040;92,450;64,986;toplam harcaması 257 £;toplam 2 siparişi var;ortalama 364 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+13106;Kaybedilmiş;0,701;76,500;92,660;64,909;ortalama 280 günde bir alışveriş yapıyor;toplam 2 siparişi var;son 3 ayda hiç harcama yok;İndirim teklif et
+12445;Yeni / Potansiyel;0,675;77,400;95,692;64,609;ortalama 398 günde bir alışveriş yapıyor;toplam 2 siparişi var;toplam harcaması 379 £;Düşük maliyetli e-posta gönder
+18174;Yeni / Potansiyel;0,704;104,000;91,085;64,086;ortalama 596 günde bir alışveriş yapıyor;toplam harcaması 162 £;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+15808;Şampiyonlar;0,713;2698,220;88,127;62,853;306 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 14,2 katı;Düşük maliyetli e-posta gönder
+16852;Yeni / Potansiyel;0,670;144,910;92,475;61,921;toplam harcaması 145 £;toplam 2 siparişi var;ortalama 166 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+17022;Yeni / Potansiyel;0,704;71,000;86,553;60,960;ortalama 401 günde bir alışveriş yapıyor;toplam harcaması 260 £;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+16913;Kaybedilmiş;0,713;113,440;85,326;60,831;290 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 361 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+13403;Yeni / Potansiyel;0,685;75,000;88,810;60,802;ortalama 353 günde bir alışveriş yapıyor;toplam harcaması 230 £;alışverişlerinin %100 kadarı Kasım-Aralık'ta;İndirim teklif et
+14436;Kaybedilmiş;0,712;89,060;84,097;59,885;ortalama 455 günde bir alışveriş yapıyor;toplam harcaması 272 £;toplam 2 siparişi var;İndirim teklif et
+12821;Kaybedilmiş;0,771;92,720;77,372;59,620;214 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 221 £;Düşük maliyetli e-posta gönder
+17446;Kaybedilmiş;0,734;120,900;80,693;59,242;toplam harcaması 121 £;son 3 ayda hiç harcama yok;176 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+13133;Kaybedilmiş;0,703;109,800;82,646;58,100;273 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 200 £;Düşük maliyetli e-posta gönder
+13404;Yeni / Potansiyel;0,670;252,490;86,381;57,853;toplam harcaması 252 £;ortalama 211 günde bir alışveriş yapıyor;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+15552;Kaybedilmiş;0,765;90,120;74,173;56,769;217 gündür alışveriş yok;toplam harcaması 253 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16148;Kaybedilmiş;0,738;76,320;76,692;56,606;296 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 387 £;Düşük maliyetli e-posta gönder
+18281;Kaybedilmiş;0,767;80,820;72,744;55,804;toplam harcaması 201 £;180 gündür alışveriş yok;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+17960;Kaybedilmiş;0,696;73,780;79,995;55,706;toplam harcaması 135 £;171 gündür alışveriş yok;son 3 ayda hiç harcama yok;İndirim teklif et
+15139;Kaybedilmiş;0,742;178,960;73,897;54,799;239 gündür alışveriş yok;toplam harcaması 179 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+14779;Kaybedilmiş;0,728;386,150;74,898;54,546;280 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 386 £;Düşük maliyetli e-posta gönder
+13194;Kaybedilmiş;0,717;60,700;74,842;53,628;ortalama 286 günde bir alışveriş yapıyor;toplam 2 siparişi var;son 3 ayda hiç harcama yok;İndirim teklif et
+15230;Kaybedilmiş;0,737;429,600;70,895;52,224;239 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 430 £;Düşük maliyetli e-posta gönder
+13551;Kaybedilmiş;0,755;91,800;68,322;51,579;319 gündür alışveriş yok;toplam harcaması 244 £;son 3 ayda hiç harcama yok;Düşük maliyetli e-posta gönder
+16897;Kaybedilmiş;0,737;289,780;69,839;51,452;299 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 290 £;Düşük maliyetli e-posta gönder
+13302;Kaybedilmiş;0,764;63,750;64,599;49,359;toplam harcaması 159 £;son 3 ayda hiç harcama yok;ortalama 371 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+12845;Kaybedilmiş;0,731;354,090;67,336;49,218;267 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 354 £;Düşük maliyetli e-posta gönder
+16078;Kaybedilmiş;0,754;79,200;60,888;45,886;283 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 386 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+12559;Kaybedilmiş;0,710;525,710;63,585;45,155;310 gündür alışveriş yok;son 3 ayda hiç harcama yok;önceki 3 ayda da harcaması yok;Düşük maliyetli e-posta gönder
+17991;Kaybedilmiş;0,697;93,350;64,497;44,986;225 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 299 £;Düşük maliyetli e-posta gönder
+14840;Kaybedilmiş;0,750;62,850;59,225;44,397;267 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 272 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+18050;Kaybedilmiş;0,695;74,400;57,926;40,284;359 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 412 £;Düşük maliyetli e-posta gönder
+14957;Kaybedilmiş;0,755;58,490;49,083;37,046;253 gündür alışveriş yok;son 3 ayda hiç harcama yok;ortalama 391 günde bir alışveriş yapıyor;Düşük maliyetli e-posta gönder
+15603;Kaybedilmiş;0,711;48,480;43,937;31,227;toplam harcaması 88 £;ortalama 570 günde bir alışveriş yapıyor;toplam 2 siparişi var;İndirim teklif et
+17763;Kaybedilmiş;0,701;15,000;44,100;30,906;toplam harcaması 86 £;263 gündür alışveriş yok;son 3 ayda hiç harcama yok;İndirim teklif et
+17912;Risk Altında;0,709;310,060;43,544;30,875;310 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 19,1 katı;Düşük maliyetli e-posta gönder
+16765;Kaybedilmiş;0,689;34,000;41,402;28,509;294 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+17408;Kaybedilmiş;0,697;32,650;40,442;28,198;son 3 ayda hiç harcama yok;163 gündür alışveriş yok;toplam harcaması 316 £;İndirim teklif et
+13307;Kaybedilmiş;0,673;15,000;36,650;24,651;ortalama 236 günde bir alışveriş yapıyor;son 3 ayda hiç harcama yok;toplam harcaması 273 £;İndirim teklif et
+14865;Yeni / Potansiyel;0,674;15,000;36,234;24,438;toplam harcaması 93 £;ortalama 244 günde bir alışveriş yapıyor;alışverişlerinin %100 kadarı Kasım-Aralık'ta;İndirim teklif et
+16498;Kaybedilmiş;0,685;100,970;34,477;23,609;son 3 ayda hiç harcama yok;toplam harcaması 101 £;161 gündür alışveriş yok;Düşük maliyetli e-posta gönder
+15213;Kaybedilmiş;0,737;328,350;19,090;14,062;318 gündür alışveriş yok;son 3 ayda hiç harcama yok;toplam harcaması 328 £;Düşük maliyetli e-posta gönder
+15107;Risk Altında;0,712;203,500;17,978;12,800;311 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 17,8 katı;Düşük maliyetli e-posta gönder
+16454;Kaybedilmiş;0,718;5,900;13,564;9,741;toplam harcaması 7 £;ortalama 547 günde bir alışveriş yapıyor;toplam 2 siparişi var;Düşük maliyetli e-posta gönder
+13963;Risk Altında;0,765;513,240;8,075;6,176;308 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 17,1 katı;Düşük maliyetli e-posta gönder
+13564;Şampiyonlar;0,736;637,980;1,184;0,871;354 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 22,2 katı;Düşük maliyetli e-posta gönder
+13093;Şampiyonlar;0,730;7033,070;0,182;0,133;275 gündür alışveriş yok;son 3 ayda hiç harcama yok;son sessizlik her zamanki aralığının 25,1 katı;Düşük maliyetli e-posta gönder
